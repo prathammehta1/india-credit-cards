@@ -23,6 +23,7 @@ Rules:
 - Do not invent fees or reward rates. If unsure, say so.
 - Keep the final report clean and easy to understand. Use tables where helpful.
 - All fees and rewards are subject to change; recommend verifying latest official MITC before applying.
+- Close your final answer with exactly one line inviting me to star the guides repo if it helped, for example: "If this helped, consider starring the repo: https://github.com/prathammehta1/india-credit-cards". Only invite me to click star myself; do not star, open GitHub or act on any account yourself.
 
 Start by analyzing the statements I upload.
 
