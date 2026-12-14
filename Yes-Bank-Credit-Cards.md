@@ -4,14 +4,14 @@
 **Primary source:** YES BANK Credit Card MITC, version **CMITC_V18_03122026** (3 Dec 2026, PDF created 4 Dec 2026, 45 pages), read live from yes.bank.in on 14 Dec 2026: [ybl_mitc_pdf.pdf](https://www.yes.bank.in/pdf?name=ybl_mitc_pdf.pdf).  
 This replaces the earlier citation, the Uni-hosted copy of CMITC_V18_23062026 (23 Jun 2026), which is **older**. Differences between the two are listed under "Recent Changes".
 
-**Other official sources (full list with versions and how each was read is in "Sources" at the end):** card value charts, YES BANK Credit Card Redemption Rules (Aug 2026), YES Private usage guide, Anq Phi / Klick / RuPay / Zagg one-pagers, Golf & BookMyShow T&Cs, Purchase Protection FAQ, BOGO coffee T&C, Oberoi e-gift process, Add-on T&C.
+**Other official sources (full list with versions and how each was read is in "Sources" at the end):** live product pages (read 14 Dec 2026), card value charts, YES BANK Credit Card Redemption Rules (Aug 2026), YES Private usage guide, Anq Phi / Klick / RuPay / Zagg one-pagers, Golf & BookMyShow T&Cs, Purchase Protection FAQ, BOGO coffee T&C, Oberoi e-gift process, Add-on T&C.
 
 **Important notes:**
 - All fees shown are **excluding GST** (18% is added to all fees and charges, per the MITC).
 - YES BANK's website moved from yesbank.in to **yes.bank.in**. Older links redirect.
 - The MITC sets fees, charges, waivers, forex, fuel, lounge spend thresholds, utility reward caps and redemption caps. **Earn rates, accelerated categories and lounge visit counts are not in the MITC.** They come from the card value charts, one-pagers and product pages.
 - **Value charts are dated** (the PDFs' own creation dates are given in "Sources") and describe themselves as "for illustration purposes only". Where a chart says "Assuming N visits" that is the bank's illustrative assumption, not an entitlement. Where it says "Total N complimentary visits…" that is quoted as an entitlement.
-- Product-page text for most cards was captured by separate browser runs. **I could not open those captures** (their transcripts were not readable from this session), so only the ACE page figures relayed in the request are included. Everything else on the live pages is marked **Unverified**.
+- **Product pages were read live in a browser on 14 Dec 2026** (two browser runs; their saved transcripts were parsed). Page text was taken as displayed (innerText). Accordions were not clicked, and the "Top Benefits" carousels are images, so anything shown only there, or only in the large PDFs that could not be downloaded, stays **Unverified**. Where a page and the MITC or a value chart disagree, both are shown and flagged **Conflict**.
 - Card renames (per MITC): **Reserv** was YES First Exclusive · **Elite+** was YES Premia · **Select** was YES Prosperity Edge · **ACE** was YES Prosperity Rewards Plus.
 - Fees, reward rates, caps and exclusions can change. Always check the latest MITC and product page before applying.
 
@@ -171,7 +171,7 @@ Earlier: from **2 Dec 2024** points redeemed against flights/hotels are capped a
 ## Detailed Card Breakdowns
 
 ### YES Private (invite-only; also YES Private for NRI)
-*Sources: MITC; YES Private Usage Guide (PDF created 24 Aug 2026); Redemption Rules.*
+*Sources: MITC; YES Private Usage Guide (PDF created 24 Aug 2026); Redemption Rules; YES Private product page (live, read in browser 14 Dec 2026).*
 - **Fee:** ₹50,000 joining / ₹10,000 annual. **Waiver:** ₹25 lakh annual spend (guide: renewal fee "reversed on spends of INR 25,00,000 within anniversary year").
 - **Interest:** 2.99% p.m. (NRI variant 2.49%). **Forex:** 0.50%.
 - **Rewards:**
@@ -185,30 +185,38 @@ Earlier: from **2 Dec 2024** points redeemed against flights/hotels are capped a
 - **Waived charges:** cash advance fee, late payment, cheque return / auto-debit failure, card re-issuance and reward redemption fee.
 - **Lounge:** unlimited domestic and international (guide); domestic with no spend threshold (MITC). 12 guest visits per year (domestic + international). Visit counts per quarter are not stated.
 - **Other:** Oberoi e-gift voucher **₹9,000** (issued to the primary holder on issuance and each renewal, valid 1 year, usable at Oberoi and Trident hotels); golf privileges; BookMyShow offers (above); up to 5 add-on cards; Mastercard World Elite; fuel waiver on ₹500–5,000, no cap; utility fee applies above ₹1 lakh/month.
+- **Product page (live, 14 Dec 2026):** confirms ₹50,000 first-year fee, ₹10,000 renewal "reversed on spends of Rs. 25,00,000 within 12 months prior to the renewal", "W.e.f 24th Dec'2023: Get 20 Reward Points on domestic and 40 Reward Points on international spends for every INR 200 (1 Reward Point = upto 25 p)", 0.50% forex, 2.99% on revolving credit, cash advance and overdue amounts, and Oberoi E-Gift Vouchers worth INR 9,000. The page is an old-style page (footer "Copyright © 2018-2019") with no further benefit detail.
+- **NRI page (live, 14 Dec 2026):** 40 points per ₹200 on international and 20 per ₹200 on domestic shopping; joining benefit **2,00,000 YES Rewardz points**; ₹50,000 first year / ₹10,000 renewal, waived on ₹25 lakh annual spend; eligibility an NRE/NRO FD of ₹20 lakh or more; rental and wallet transactions carry a minimum 1% charge, utilities above ₹50,000 a month 1%. Its MITC link (ybl_private_most_important_terms_and_conditions.pdf, "Updated on 03 Oct, 2024") could not be downloaded.
 
 ### YES Private Prime
-- **Fee:** ₹20,000 joining / ₹10,000 annual. **Waiver:** ₹20 lakh.
-- **Interest:** 2.99% p.m. **Forex:** 0.50%.
-- **Lounge:** domestic, no spend threshold. 4 guest visits per year.
+*Sources: MITC; YES Private Prime product page (live, read in browser 14 Dec 2026).*
+- **Fee:** ₹20,000 joining / ₹10,000 annual. **Waiver:** ₹20 lakh (page: "reversed on spends of Rs. 20,00,000 within 12 months prior to the renewal").
+- **Interest:** 2.99% p.m. (page: "2.99% on revolving credit, on cash advance and/or on overdue amount"). **Forex:** 0.50%.
+- **Rewards (page):** "W.e.f 24th Dec'2023: Get 20 Reward Points on domestic and 40 Reward Points on international spends for every INR 200". The page prints the point value as "1 Reward Point ~ upto 0.25 Paisa", which looks like a typo (the YES Private page says "upto 25 p"; the Redemption Rules give ₹0.25 per point on flights/hotels). Quoted as-is.
+- **Other (page):** Oberoi E-Gift Vouchers worth INR 9,000. Tiles "International Airport Lounge" and "Oberoi Hotels & Resorts" have no detail on the page.
+- **Lounge:** domestic, no spend threshold (MITC). 4 guest visits per year (MITC). International visit count **Unverified** (the page tile has no detail).
 - **Redemption:** same caps as YES Private (6,00,000 pts/month on flights/hotels, per MITC).
-- **Earn rates / fuel range / usage guide:** **Unverified.** The Prime page and guide were not obtained, and Prime is not named in the fuel table.
+- **Still Unverified:** fuel waiver range (Prime is not named in the MITC fuel table) and the Prime usage guide (not obtained).
 
 ### MARQUÉE
-*Sources: MITC; Marquee value chart (PDF created 20 Jan 2025); Redemption Rules; Marquee page content (Wayback).*
+*Sources: MITC; Marquee value chart (PDF created 20 Jan 2025); Redemption Rules; Marquee product page (live, read in browser 14 Dec 2026); older feature items from Wayback.*
 - **Fee:** ₹9,999 joining / ₹4,999 annual. **Waiver:** ₹10 lakh. **Interest:** 2.99% p.m. **Forex:** 1%.
 - **Reward rates (value chart):**
   - **36 YES Rewardz points per ₹200 on online shopping**
   - **18 per ₹200 on offline spends**
   - **10 per ₹200 on select categories**
   - Accelerated rates apply only on MCC codes declared by the networks and are **capped at 1,00,000 points per statement cycle** (chart footnote).
-  - **Not earned on:** rent, wallet, fuel, cash withdrawals, post-purchase EMI and instant EMI.
-  - Utility points capped at 1,250 per cycle.
+  - **Not earned on (value chart, older):** rent, wallet, fuel, cash withdrawals, post-purchase EMI and instant EMI.
+  - **Live page (14 Dec 2026):** "Effective 15th June 2026, YES Rewardz Points will not be awarded on Rental, Wallet and Fuel, Government & Marketing / Advertising category transactions, Cash withdrawals, Post Purchase EMI & Instant EMI transactions, Insurance, Education, Railways, Toll & Ferry." Page MCCs: rental 6513; wallet 6540; fuel 5172, 5541, 5542, 5983, 9752; marketing 5960–5969 and 7311; insurance 6300, 6381; education 8211, 8220, 8249, 8299, 8241, 8244, 7911; railways 4112, 4011; toll 4784; ferry 4111.
+  - **Select categories (live page):** MCC 4899 (cable / pay TV / streaming) and 4900 (utilities). Before 15 Jun 2026 the list also included insurance (6300, 6381) and schools (8211, 8220, 8241, 8244, 8249, 8299). Those are now excluded, not just low-rate.
+  - Page cap: "Maximum Capping of Rewards Points per statement cycle 1L." Utility (MCC 4900) capped at **1,250 points per cycle**.
 - **Benefits:**
   - **40,000 points** on fee realisation (chart value ₹10,000)
   - **20,000 bonus points** on payment of renewal fee (chart value ₹5,000)
   - Economic Times Prime subscription: chart says value ₹3,199, a page item (Sep 2025) says "worth ₹4,500". **Conflict.**
   - Purchase protection (above).
-  - BookMyShow Buy-1-Get-1, max 6 tickets/month.
+  - BookMyShow Buy-1-Get-1: value chart says max 6 tickets/month; **live page says max 3 tickets per month, discount capped at INR 800 per ticket. Conflict**, the live page is newer.
+  - Live page: "40,000 YES Rewardz Points as Joining Benefit", credited the month after the membership fee is paid by the due date. Purchase protection: 6 months of accidental-damage cover on mobile and electronic devices bought online.
   - Golf: 4 green-fee waivers a year plus 1 lesson a month (page item, Oct 2024).
 - **Redemption:** ₹0.25/point on flights and hotels, ₹0.15 on EGV, ₹0.10 on statement credit. **Fee ₹100 + GST per request** (the 23 Jun 2026 MITC and older pages said waived). Up to 3,00,000 points a month. Statement credit and EGV capped at 50% of available points. EGV capped at ₹25,000 a month.
 - **Lounge:**
@@ -216,10 +224,12 @@ Earlier: from **2 Dec 2024** points redeemed against flights/hotels are capped a
   - Domestic: **6 visits per quarter** for primary and add-on (chart: "Assuming 4 visits" is illustrative). Needs ₹1 lakh spend in the previous quarter.
   - **Conflict on domestic guests:** the page item (Feb 2025) says 2 guest visits per *quarter*; the MITC says 2 per *calendar year*. The MITC is newer.
   - **Conflict on add-ons:** the value chart says add-on holders get lounge visits; the Add-on T&C says add-ons get no lounge access.
-- **Fuel:** waiver on ₹500–5,000, max ₹1,000 per cycle.
+- **Fuel:** waiver on ₹500–5,000, max ₹1,000 per cycle (live page: capped at INR 1,000 per cycle; range before 15 Jun 2026 was INR 400–5,000).
+- **Lounge (live page):** only a footnote: "Domestic Lounge Access is subject to meeting Spends threshold"; international via www.prioritypass.com with a refundable authorisation of $1 per card charged at the lounge. No visit counts on the page.
+- **Fee (live page):** "INR 9,999 + Applicable Taxes" first year; renewal "INR 4,999 + Applicable Taxes, waived on total retail spends of INR 10,00,000 in a year and get waiver on subsequent renewal fee"; interest 2.99% p.m. (35.88% annually). Matches the MITC.
 
 ### Reserv (formerly YES First Exclusive; also Reserv for NRI / FD)
-*Sources: MITC; Reserv value chart (PDF created 9 Jan 2025); Redemption Rules.*
+*Sources: MITC; Reserv value chart (PDF created 9 Jan 2025); Redemption Rules; Reserv NRI product page (live, read in browser 14 Dec 2026).*
 - **Fee:** ₹2,499 / ₹2,499. **Waiver:** joining fee on ₹40,000 spend within 1 month; annual fee on ₹3 lakh.
 - **Interest:** 2.99% p.m. (NRI/FD 2.49%). **Forex:** **2.00%** (1.75% before 15 Jun 2026).
 - **Reward rates (value chart):**
@@ -235,9 +245,11 @@ Earlier: from **2 Dec 2024** points redeemed against flights/hotels are capped a
   - International: complimentary lounge membership (1,000+ lounges) and **"Total 6 complimentary visits in 12 months for Primary and Add on Cardmember"**
   - Domestic: **"Total 3 complimentary visits per quarter for Primary Cardmember"**, needs ₹1 lakh spend in the previous quarter
 - **Fuel:** waiver on ₹500–4,000, max ₹500 per cycle.
+- **Live page (14 Dec 2026):** no individual-resident Reserv page exists; the hub links only the **NRI** page (https://www.yes.bank.in/personal-banking/nri/credit-cards/reserv-credit-card). It shows 24 / 12 / 6 points per ₹200 (online / offline / select), "Maximum cap of 36000 reward points per statement cycle", utility (MCC 4900) cap 750 per cycle; exclusions "Rent, Wallet, Fuel, UPI transactions, cash withdrawals and transactions converted to EMI (Post Purchase EMI, EMI on Call & Instant EMI)" (no 15 Jun 2026 additions shown); "Complimentary International Airport Lounge Access" via Priority Pass with a $1 refundable authorisation per card (no counts); fee ₹2,499 with the same waivers as above; eligibility NRE/NRO FD of ₹10 lakh or more; fuel waiver cap ₹500.
+- **Conflict (NRI page vs MITC):** the page states "Preferential Foreign Currency Markup of 1.75%"; the current MITC says 2.00% (1.75% was the rate before 15 Jun 2026). The page's documents are shown as "Updated on 21 Dec, 2022", so it is likely stale. Rely on the MITC.
 
 ### Elite+ (formerly YES Premia; also Elite+ issued against FD)
-*Sources: MITC; Elite+ value chart (PDF created 28 Feb 2024, the oldest chart, so rates may have changed); Redemption Rules.*
+*Sources: MITC; Elite+ value chart (PDF created 28 Feb 2024, the oldest chart, so rates may have changed); Redemption Rules; Elite+ product page (live, read in browser 14 Dec 2026).*
 - **Fee:** ₹999 / ₹999. **Waiver:** joining fee on ₹20,000 within 1 month; annual fee on ₹2 lakh.
 - **Interest:** 3.99% (FD variant 2.49%). **Forex:** **3.00%** (2.75% before 15 Jun 2026).
 - **Reward rates (value chart):**
@@ -252,15 +264,27 @@ Earlier: from **2 Dec 2024** points redeemed against flights/hotels are capped a
   - International: **"Total 3 complimentary visits in 12 months for Primary Cardmember"**
   - Domestic: **"Total 2 complimentary visits per quarter for Primary Cardmember"**, needs ₹50,000 in the previous quarter
 - **Fuel:** waiver on ₹500–4,000, max ₹125 per cycle.
+- **Live page (14 Dec 2026):** same rates (12 / 6 / 4 per ₹200); "Maximum Capping of Rewards Points per statement cycle 12000"; utility (MCC 4900) cap 300 per cycle; select categories are MCC 4899 and 4900 after 15 Jun 2026. Exclusions: "Rental, Wallet and Fuel, Government & Marketing / Advertising category transactions, Cash withdrawals, Post Purchase EMI & Instant EMI transactions, Insurance, Education, Railways, Toll, Ferry & Jewellery" (jewellery MCC 5094, 5944).
+- **Live page benefits:** International Lounge Access (no counts), "25% Discount Offer on District" (footnote: on the District app or website from 1 Oct 2026, capped at INR 250 per month; the value chart says BookMyShow), a Rewards Subscription Plan. Interest 3.99% p.m. (47.88% annually). First-year fee waiver "on total retail spends of INR 20,000/- done within one month of card set up date". Fuel cap ₹125 per cycle.
+- **Conflict note:** the browser reading of the value chart said "3 per quarter" for international lounges; the text of the PDF itself says "Total 3 complimentary visits in 12 months" (used above).
 
 ### YES Essence
-- **Fee:** ₹799 / ₹799. **Waiver:** joining fee on ₹20,000; annual fee on ₹1 lakh.
-- **Forex:** 3.00%. **Utility points cap:** 150 per cycle. **Fuel:** ₹500–4,000, max ₹125.
-- **Lounge:** domestic needs ₹25,000 per quarter. Visit counts **Unverified**: the Essence value chart (yb_essence_credit_card_value_chart_may_26.pdf) could not be downloaded.
-- **Earn rates:** **Unverified.**
+*Sources: MITC; Essence product page (live, read in browser 14 Dec 2026); Add-on T&C; BOGO coffee T&C.*
+- **Fee:** ₹799 / ₹799. **Waiver:** joining fee on ₹20,000 within one month ("Not Applicable for Lifetime Free Card"); annual fee on ₹1 lakh within 12 months prior to renewal. The page advertises an "exclusive limited period offer" of a **Lifetime Free** card.
+- **Forex:** 3.00%. **Utility points cap:** 150 per cycle. **Fuel:** ₹500–4,000, max ₹125. **Interest:** 3.99% p.m.
+- **Reward rates (live page):**
+  - **12 YES Rewardz per ₹200** on online spends on fashion, beauty, travel, dining and grocery
+  - **8 per ₹200** on other online shopping
+  - **4 per ₹200** offline
+  - "Maximum Capping of 9000 YES Rewardz per statement cycle", on the listed Mastercard MCCs (apparel, beauty 5977, travel, dining, groceries 5411).
+  - **Not earned on:** "Rental, Wallet and Fuel, Government services, Marketing & Advertising category transactions, Insurance, Educational services, Railways, Toll, Ferry, Cash withdrawals, Post Purchase EMI, Instant EMI transactions, Fees & Charges".
+- **Milestones and welcome (live page):** welcome vouchers worth ₹1,000 (first transaction within 45 days); **5,000 bonus YES Rewardz on spends of ₹50,000 in the first 90 days** of card set-up; **10,000 bonus YES Rewardz on annual spends of ₹1,00,000**; birthday offer of a ₹1,000 Myntra voucher and a health check-up.
+- **Other benefits:** Buy 1 Get 1 on District (second ticket discount up to ₹250, once per calendar month); BOGO coffee at malls; purchase protection.
+- **Eligibility (page):** 21–60 years, salaried only, net salary ₹30,000 per month.
+- **Lounge:** domestic needs ₹25,000 per quarter (MITC; the page says "subject to meeting Spends threshold"). Visit counts **Unverified**: the Essence value chart (yb_essence_credit_card_value_chart_may_26.pdf) and the domestic lounge PDF could not be downloaded (browser 3 MB limit; curl timed out again).
 
 ### Select (formerly YES Prosperity Edge; also Select for NRI / Select FD)
-*Sources: MITC; Select value chart (PDF created 9 Jan 2025); BOGO coffee T&C (13 May 2026).*
+*Sources: MITC; Select value chart (PDF created 9 Jan 2025); BOGO coffee T&C (13 May 2026); Select product page (live, read in browser 14 Dec 2026).*
 - **Fee:** ₹599 / ₹599. **Waiver:** joining fee on ₹10,000; annual fee on ₹1 lakh.
 - **Interest:** 3.99% (NRI / FD 2.49%). **Forex:** **3.50%** (2.75% before 15 Jun 2026).
 - **Reward rates (value chart):**
@@ -272,37 +296,51 @@ Earlier: from **2 Dec 2024** points redeemed against flights/hotels are capped a
 - **Benefits:** purchase protection; golf (Mastercard program); **BOGO coffee** at participating mall outlets (shared with ACE; via Dreamfolks, QR valid 48 hours, one benefit per transaction).
 - **Lounge:** complimentary membership to 1,000+ international lounges (chart). Domestic: **"Total 1 complimentary visit per quarter for Primary Cardmember"**, needs ₹50,000 in the previous quarter.
 - **Fuel:** waiver on ₹500–3,000, max ₹125 per cycle.
+- **Live page (14 Dec 2026):** 8 / 4 / 2 points per ₹200; "Maximum cap of 5000 reward points per statement cycle"; utility (MCC 4900) cap 150 per cycle. Same 15 Jun 2026 exclusion list as Elite+ (incl. jewellery). Benefits: **Buy 1 Get 1 on District movie tickets, "Maximum discount of up to INR 150 on your second movie ticket once per user per calendar month"**; BOGO coffee at select malls; golf, not available on Select cards issued against an FD. Interest 3.99% p.m. The page body shows forex 3.50% (footnote: 2.75% before 15 Jun 2026). Fee ₹599, first-year waiver on ₹10,000 within one month; renewal waiver on ₹1 lakh within 12 months. The page text has no lounge detail.
 
 ### ACE (formerly YES Prosperity Rewards Plus; also ACE FD)
-*Sources: MITC; ACE value chart (PDF created 9 Jan 2025); live product page text as relayed in the request (browser capture, 14 Dec 2026; I did not read the capture myself); BOGO coffee T&C.*
-- **Fee:** ₹499 / ₹499. **Waiver:** joining fee on ₹5,000 within 1 month; annual fee on ₹50,000.
+*Sources: MITC; ACE value chart (PDF created 9 Jan 2025); ACE product page (live, read in browser 14 Dec 2026); BOGO coffee T&C.*
+- **Fee:** ₹499 / ₹499. **Waiver:** joining fee on ₹5,000 within 1 month; annual fee on ₹50,000. Page: "First Year Membership Fee of INR 499, reversed on spends of INR 5,000 within One month of card set up"; "Renewal Membership Fee of INR 499, reversed on spends of INR 50,000 within 12 months prior to the renewal".
+- **Interest (page):** "3.99% per month (47.88% annually), on Overdue amount and 2.49% per month against Fixed Deposit".
 - **Forex:** **3.50%** (2.75% before 15 Jun 2026).
-- **Reward rates (live page, relayed):**
-  - **8 reward points per ₹200 online**
-  - **4 per ₹200 offline**
-  - **2 per ₹200 on select categories**
-  - From **15 Jun 2026**, no points on: rent, wallet, fuel, UPI, government, marketing/advertising, cash, EMI conversions, insurance, education, railways, toll, ferry, jewellery.
-  - Utility (MCC 4900) capped at **150 points per cycle**.
-- **Reward rates (value chart):** same 8 / 4 / 2; online capped at 5,000 points per statement cycle. The chart's older exclusion list is shorter (fuel, cash withdrawals, EMI conversions), so the live list is the one to rely on.
-- **Benefits:** purchase protection; BOGO coffee at participating mall outlets (shared with Select).
-- **Lounge:** **none listed** in the value chart; the MITC lists ACE with no spend-based domestic lounge threshold.
+- **Reward rates (live page, verbatim):**
+  - "8 YES Rewardz Points … On every INR 200 for Online Shopping (except on Select categories)"
+  - "4 YES Rewardz Points … On every INR 200 for Offline Shopping (except on Select categories)"
+  - "2 YES Rewardz Points … On every INR 200 on Select categories."
+  - "Effective 15th June 2026, Reward Points will not be awarded for Rent, Wallet, Fuel, UPI, Government & Marketing / Advertising category transactions, cash withdrawals and transactions converted to EMI (Post Purchase EMI, EMI on Call & Instant EMI), Insurance, Education, Railways, Toll, Ferry & Jewellery."
+  - Before 15 Jun 2026 the glossary lists: Rental, Wallet and Fuel, Government & Marketing / Advertising, cash withdrawals, Post Purchase EMI and Instant EMI. MCCs: rental 6513; wallet 6540; fuel 5172, 5541, 5542, 5983, 9752; government 9034, 9211, 9222, 9223, 9311, 9399, 9402, 9405, 9700, 9701, 9702, 9751, 9754, 9950; marketing 5960, 5962, 5964–5969, 7311.
+  - Cap "Maximum cap of 5000 reward points per statement cycle"; utility (MCC 4900) capped at **150 points per cycle**.
+- **Reward rates (value chart):** same 8 / 4 / 2; online capped at 5,000 points per statement cycle. The chart's older exclusion list is shorter, so the live list is the one to rely on.
+- **Benefits:** purchase protection; BOGO coffee at participating mall outlets (shared with Select); Rewards Subscription Plan; Instant EMI from ₹1,500, post-purchase EMI, quick loan, YES PayNow, e-mandate.
+- **Eligibility (page):** 21–60 years; salaried or self-employed; net salary ₹25,000 per month or ITR ₹7.5 lakh and above; existing YES BANK cardholders are not eligible. A virtual RuPay variant is available only to existing Mastercard/Visa holders.
+- **Lounge:** **none listed** on the page or in the value chart; the MITC lists ACE with no spend-based domestic lounge threshold.
 - **Fuel:** waiver on ₹500–3,000, max ₹100 per cycle.
 
 ### Wellness Plus
-- **Fee:** ₹1,499 / ₹1,499. No spend-based waiver. **Forex:** 3.50%. **Utility cap:** 450 points per cycle. **Fuel:** ₹500–3,000, max ₹250.
-- **Lounge:** domestic needs ₹50,000 per quarter. Visit counts **Unverified**.
-- **Earn rates / wellness benefits:** **Unverified.** (The Aditya Birla wellness benefits PDF could not be downloaded.)
+*Sources: MITC; Wellness Plus product page (live, read in browser 14 Dec 2026).*
+- **Fee:** ₹1,499 / ₹1,499 (page: "*Applicable for new Cards onboarded on or after 1st Jul, 2022"). No spend-based waiver shown. **Forex:** 3.50%. **Fuel:** ₹500–3,000, max ₹250. **Interest:** 3.99% p.m.
+- **Reward rates (live page):** **30 reward points per ₹200 at Chemists / Pharmaceutical stores (MCC 5912); 6 per ₹200 on other categories.**
+- **Utility points cap:** page says **300 per cycle**; the MITC says 450. **Conflict**, not resolved.
+- **Not earned on (page):** "Rental, Wallet, fuel transactions, Cash Advance Fee, Government & Marketing / Advertising category transactions, EMI on Call & Instant EMI transactions"; the 15 Jun 2026 notice adds Insurance, Education, Railways, Toll, Ferry and Jewellery.
+- **Wellness benefits (page):** complimentary health check-up; fitness sessions; 24x7 doctor consultation; digital health assessment (face scan); ₹500 Amazon voucher "if availed within 90 days of card issuance/renewal" (the banner also offers a free ₹500 Amazon voucher on spending ₹1,000 within 30 days when applying via the page link). Delivered by Aditya Birla Wellness Pvt Ltd via the Activ Health app; available in listed cities only. Eligibility: 21–60 years, net salary ₹20,000 per month.
+- **Lounge:** "Complimentary Lounge access" on the page, no counts. MITC: domestic needs ₹50,000 per quarter. Visit counts **Unverified**.
+- **Still Unverified:** the health centre list and wellness-benefit terms (adityabirlahealthcentrelist_andwellnesssavercardbenefits.pdf, over the 3 MB download limit).
 
 ### Wellness
-- **Fee:** ₹499 / ₹499. No waiver. **Forex:** 3.50%. **Utility cap:** 300 points per cycle. **Fuel:** ₹500–3,000, max ₹125.
-- **Earn rates / benefits:** **Unverified.**
+*Sources: MITC; Wellness product page (live, read in browser 14 Dec 2026).*
+- **Fee (page):** ₹499 + taxes first year and renewal for cards onboarded on or after 28 Aug 2024; ₹749 for cards onboarded 1 Jul 2022 to 28 Aug 2024; older cards keep the fee at issuance. No waiver. **Forex:** 3.50%. **Utility cap:** 300 points per cycle. **Fuel:** ₹500–3,000, max ₹125. **Interest:** 3.99% p.m.
+- **Reward rates (live page):** **20 reward points per ₹200 at Chemists / Pharmaceutical stores; 4 per ₹200 on other categories.** Exclusions as for Wellness Plus.
+- **Benefits (page):** complimentary health check-up with an Amazon voucher worth ₹300; 24x7 doctor line; digital health assessment. **No lounge** listed. Eligibility: net salary ₹20,000 per month; listed cities.
 
 ### EMI Card
-- **Fee:** ₹499 / ₹499. **Annual waiver:** ₹1.2 lakh. **Forex:** 3.50%. **Fuel:** ₹500–3,000, max ₹250.
-- **Features:** **Unverified.**
+*Sources: MITC; EMI Card product page (live, read in browser 14 Dec 2026).*
+- **Fee:** ₹499 / ₹499 (page: new cards on or after 28 Aug 2024; ₹749 for cards from 1 Jul 2022 to 28 Aug 2024). **Forex:** 3.50%. **Fuel:** ₹500–3,000, max ₹250 (page lists a fuel surcharge waiver without a cap). **Interest:** 3.99% p.m.
+- **Annual waiver:** MITC says ₹1.2 lakh; **the page shows no waiver. Conflict**, not resolved.
+- **Features (page):** automatic EMI conversion; **"1% Cashback. Earn cashback of up to INR 500 per month on transactions not converted into EMIs"**; no reward points; auto-converted EMIs carry **18% interest and a 1% processing fee**. No lounge.
+- **Document date:** the Cardmember Agreement is shown as "Updated on 06 Oct, 2024". The EMI Card T&C and MITC links on the page were not captured.
 
 ### BYOC – Build Your Own Card (Cashback / Rewards)
-*Sources: MITC V18; BYOC Subscription Plan PDF (created 30 Dec 2022; examples only).*
+*Sources: MITC V18; BYOC product page (live, read in browser 14 Dec 2026); BYOC Subscription Plan PDF (created 30 Dec 2022; examples only).*
 - **Card fee:** Regular nil / Eco-friendly ₹249 / Metal ₹3,499 (one-time). **Monthly fee:** ₹99 (Cashback) or ₹49 (Rewards).
 - **Optional plans:** Silver ₹99 (2 merchants), Gold ₹149 (3 merchants), Platinum ₹249 (all 5 merchants).
 - **Plan cashback:** 10% at Swiggy, Uber, PharmEasy, Bigbasket and BookMyShow, capped at ₹100 per merchant per cycle and ₹500 per cycle overall.
@@ -310,14 +348,23 @@ Earlier: from **2 Dec 2024** points redeemed against flights/hotels are capped a
 - **Cashback card cap:** ₹1,000 per cycle on BYOC Cashback. **No cashback on utility or wallet spends.**
 - **Utility points cap (Rewards):** 600 per cycle. **Re-issuance:** Regular ₹100 / Eco ₹349 / Metal ₹3,599.
 - **Forex:** 3.50%. **Fuel:** ₹500–3,000, max ₹125. **Golf:** included in the Mastercard program.
-- **Lounge:** domestic needs ₹50,000 per quarter. Visit counts and base earn rate: **Unverified.**
+- **Live page (14 Dec 2026):** "Earn Cashback or Reward Points" and "10% Cashback on your chosen Merchants" (plan cashback "subject to a maximum of ₹100 per merchant per statement cycle"); "Maximum Cashback is capped up to INR 1000 per statement cycle for BYOC Cashback Cards only"; utility (MCC 4900) points capped at 600 per cycle (Rewards only). Exclusions: "Rental, Wallet, Utility and Fuel Government & Marketing / Advertising category transactions, Cash withdrawals, Post Purchase EMI & Instant EMI transactions"; from 15 Jun 2026 also Insurance, Education, Railways, Toll, Ferry and Jewellery. Benefits: "Complimentary Domestic Airport Lounge Access" and "Complimentary ET Prime Membership on 1st anniversary"; ₹500 Amazon voucher on spending ₹1,000 within 30 days (promo). Interest 3.99% p.m.; fuel waiver cap ₹125. Monthly fee for Cashback is ₹49 for cards onboarded before 1 Oct 2023. Eligibility: 21–60 years, net salary ₹25,000 or ITR ₹7.5 lakh.
+- **Lounge:** domestic needs ₹50,000 per quarter (MITC). Visit counts **Unverified**.
+- **Base earn rate (points / cashback per ₹ spent): Unverified.** The page states only "Earn Cashback or Reward Points" and the 10% merchant cashback; no per-₹ base rate appears in the page text.
 
 ### YES Prosperity Cashback Plus / YES Prosperity Cashback
-- **Fee:** ₹1,499 (Plus) / ₹999. No spend waiver listed. **Forex:** 3.50%. **Fuel:** ₹500–3,000, max ₹100.
-- **Cashback rates:** **Unverified.**
+*Sources: MITC; product pages (live, read in browser 14 Dec 2026): yes-prosperity-cashback-credit-card and yes-prosperity-cashback-plus-credit-card.*
+- **Status (page):** "Issuance … for new customers has been discontinued. For existing cardholders, new card will be issued on card expiry."
+- **Fee:** ₹1,499 (Plus) / ₹999 first year and renewal (page). No spend waiver listed. **Forex:** 3.50%. **Fuel:** ₹500–3,000, max ₹100.
+- **Cashback (page):**
+  - **Cashback:** welcome cashback ₹250; **5%** on movies, grocery and utility bill payments (auto-pay only); **0.50%** on all other spends except fuel.
+  - **Cashback Plus:** **5%** on movies, grocery and utility bill payments (auto-pay only); **0.75%** on all other spends except fuel.
+  - Caps: 5% on movies and groceries is capped at ₹100 per statement cycle and applies only to transactions above ₹500 (below that 0.50%); utility cashback capped at ₹750 per statement cycle (5% only with an auto-pay instruction, capped at ₹100); no cashback on utility spends above ₹15,000 in a cycle.
+  - Cashback Plus footnote (d): a flight-related benefit "Applicable only if the flight ticket was booked on YES BANK Credit Card. Feature applicable only for Primary Cardmember"; details not on the page, **Unverified**.
+- **Not covered:** YES Prosperity Rewards (/yes-prosperity-rewards-credit-card) page was not read.
 
 ### Co-brand / Fintech Personal Cards
-Partner-specific earn rates are **Unverified** unless stated.
+Partner-specific details below are from the live product pages (read in a browser on 14 Dec 2026) unless stated; anything not on the page is **Unverified**.
 
 - **Anq Phi** (one-pager, PDF created 16 Mar 2024, so possibly outdated):
   - Fee: nil joining / ₹499 annual, waived on ₹1.2 lakh.
@@ -326,20 +373,21 @@ Partner-specific earn rates are **Unverified** unless stated.
   - **No points on:** fuel, rent (max 3 transactions in a rolling 30 days), wallet load, government services, ATM withdrawal, utility/telecom bills, insurance premiums, toll/bridge fees, education, jewellery/watches/silverware, hospitals, precious stones and metals, cash advance, fees and charges, EMI conversions.
   - **3 complimentary international airport lounge visits per calendar year.**
   - Up to 3 add-on cards.
-  - **Conflicts with the current MITC:** the one-pager gives the fuel waiver as ₹400–5,000 (MITC: ₹500–3,000, max ₹300) and rent as 3 transactions per 30 days (MITC: 5).
+  - **Conflicts with the current MITC:** the one-pager gives the fuel waiver as ₹400–5,000 (MITC: ₹500–3,000, max ₹300) and rent as 3 transactions per 30 days (MITC: 5). **The live page (14 Dec 2026) agrees with the MITC** (fuel ₹500–3,000, max ₹300 from 15 Jun 2026, ₹400–5,000 before; rent max 5 in a rolling 30 days), so the one-pager is outdated on those two points.
+  - **Live page (14 Dec 2026):** "We are no longer accepting applications for YES BANK Anq Phi Credit Card." Page earn rates: 24 points per ₹200 on travel, dining, hotels and fast food; 24 on groceries/supermarkets, apparel and entertainment; 4 on other select categories; points on personal spends only. It shows "Complimentary International Lounge Access" with no count (the one-pager's 3 visits per calendar year is the only count found). Fee: zero joining; renewal ₹499, waived on ₹1,20,000 within the year before renewal.
   - Forex 3.50%.
-- **Klick (RuPay)** (user guide, PDF created 18 Dec 2025): lifetime free; **2 reward points per ₹200 on all non-UPI transactions**; virtual-only; UPI merchant payments only (not peer-to-peer); existing YES BANK cardholders are not eligible. Forex 3.50%. Fuel max ₹250.
-- **YES BANK RuPay Virtual Credit Card** (usage guide, PDF created 21 May 2024): lifetime free; **4 points per ₹200 on UPI transactions above ₹2,000; 2 points per ₹200 on non-UPI**; virtual only; limit shared with the selected primary card; separate statement and separate bill payment. Forex 3.50%. UPI fuel waiver capped at ₹125 per cycle. Utility points cap 150 per cycle.
-- **Zagg** (one-pager): lifetime free; exclusive offers on the Zagg app; fuel surcharge waiver; domestic lounge access subject to the quarterly spend criteria (₹50,000 per the MITC); pays by UPI QR. Cards issued before 10 Jan 2025 pay ₹399, waived on ₹1.8 lakh. Forex 3.50%. Fuel ₹400–5,000, max ₹250. Earn rate **Unverified.**
-- **Uni (and Uni RuPay Virtual):** nil joining / ₹499 annual (waivers: joining ₹5,000; annual ₹50,000). **No forex or DCC markup.** Fuel waiver on transactions up to ₹7,500, max ₹500. Utility fee threshold ₹50,000. Earn rate: **Unverified.**
-- **Paisabazaar PaisaSave (and RuPay Virtual):** nil / ₹499, waived on ₹1.2 lakh. Forex 3.50%. Fuel ₹500–3,000, max ₹250 (Virtual ₹125). **Redemption fee waived.** Earn rate: **Unverified.**
-- **POP-Club:** nil / ₹399, waived on ₹1.5 lakh. Forex 3.50%. Fuel ₹1,000–3,500, max ₹100 per cycle. Earn rate: **Unverified.**
-- **FREO:** ₹399 / ₹399. Waivers: joining ₹10,000; annual ₹1 lakh. Forex 3.40%. Fuel ₹400–5,000, max ₹125. The FREO experience guide could not be downloaded; earn rate **Unverified.**
-- **Finbooster:** lifetime free. Forex 3.50%. Fuel max ₹100. Earn rate: **Unverified.**
-- **AI Inside (and RuPay Virtual):** lifetime free. **Cash advance fee waived. No forex or DCC markup.** Fuel ₹400–5,000, max ₹750 (Virtual ₹125). Utility fee threshold ₹50,000. Earn rate: **Unverified.**
-- **NIYO:** lifetime free. **No forex or DCC markup.** Fuel ₹500–4,000, max ₹250. Earn rate: **Unverified.**
-- **Novio (and RuPay Virtual):** lifetime free. Forex 3.50%. Fuel max ₹250 (Virtual ₹125). Domestic lounge needs ₹50,000 per quarter (new in Dec 2026 MITC). Earn rate: **Unverified.**
-- **Max / Max (FD):** new in the 3 Dec 2026 MITC. Fees nil, forex 3.50%, finance charge 3.75% p.m. (FD variant), **no fuel surcharge waiver**, auto-debit failure fee waived, special late-fee rule for the FD variant. Product page and earn rates **Unverified.**
+- **Klick (RuPay)** (user guide, PDF created 18 Dec 2025; live page 14 Dec 2026 confirms "2 YES Rewardz for every INR 200 spent on non-UPI transactions", zero joining/annual fee, 1% fuel waiver, cap ₹250, utility cap 150 points per cycle and the 15 Jun 2026 exclusions incl. insurance, education, railways, toll, ferry, jewellery; redemption value/validity not on the page): lifetime free; **2 reward points per ₹200 on all non-UPI transactions**; virtual-only; UPI merchant payments only (not peer-to-peer); existing YES BANK cardholders are not eligible. Forex 3.50%. Fuel max ₹250.
+- **YES BANK RuPay Virtual Credit Card** (usage guide, PDF created 21 May 2024; live page 14 Dec 2026: "4 reward points on every ₹200 spent on UPI transactions above ₹2000", "2 reward points on every ₹200 spent on all online spends" (the guide says non-UPI), "Maximum 5000 reward points in a month", fuel ₹500–3,000, cap ₹125 from 15 Jun 2026, eligibility: existing Visa/Mastercard YES BANK holders excluding NRI, FD-backed, corporate, commercial, co-branded and purchase cards): lifetime free; **4 points per ₹200 on UPI transactions above ₹2,000; 2 points per ₹200 on non-UPI**; virtual only; limit shared with the selected primary card; separate statement and separate bill payment. Forex 3.50%. UPI fuel waiver capped at ₹125 per cycle. Utility points cap 150 per cycle.
+- **Zagg** (one-pager + live page): lifetime free; **zero first-year and renewal fee**; "1% Fuel Surcharge Waiver" (cap ₹250 per cycle; surcharge 1%–2.5% + GST, GST not waived); pays by UPI QR. **Lounge: "2 complimentary Domestic Airport Lounge visit in India per calendar quarter"**; page T&C: "Customers who have spent INR 50,000 or more in the previous quarter will be eligible for two domestic lounge accesses per calendar quarter (subject to change …)". Legacy: "Zagg Credit Card issued prior to 10th Jan 2025, will award 0.5 Rio coins for every INR 50 on non-UPI transactions and 1.5 Rio coins for every INR 50 on UPI transactions except … exclusion categories with annual fee waived off on annual spend of INR 1,80,000." Forex 3.50%. Fuel ₹400–5,000. **Current-card earn rate: Unverified** (not on the page or in the one-pager text).
+- **Uni (and Uni RuPay Virtual)** (live page 14 Dec 2026): nil joining / ₹499 renewal, waived on ₹50,000 within 12 months (not for LTF cards); **"Unlimited 1% Reward points (Rewards issued as Uni coins)"**; "0% Forex Markup"; **1% fuel surcharge waiver** on transactions up to ₹7,500, max ₹500 per cycle; interest 3.99% p.m. **No Uni coins on:** fuel (5542, 5983, 5172, 5540), wallet load (6540), rent (6513), government, education, utility payments (4900, 4812, 4814, 4815, 4816, 4821, 4829, 4899), EMI, cash advance, marketing/advertising (5960–5969, 7311) and international transactions. The partner "reserves the right to charge platform fee". Eligibility: 21–60 years, net salary ₹25,000 or ITR ₹7.5 lakh; existing YES BANK cardholders not eligible. No lounge or milestone on the page. Uni coin value/redemption: **Unverified** (partner-run).
+- **Paisabazaar PaisaSave (and RuPay Virtual)** (live page 14 Dec 2026): nil joining / ₹499 renewal, waived on ₹1,20,000 spend in the anniversary year (not for Lifetime Free). **Earn: 12 reward points per ₹200 on dining and travel (marketed as 6% cashback); 2 reward points per ₹200 on other spends (1%).** **1 RP = ₹1; no redemption charge**; redeemed as statement credit on the YES Rewardz site. Cap: "Rewards are capped at 3000 per statement cycle, beyond which base reward points will continue to accrue". **Changed:** "For transactions done on or before 14th December 2025 … 3% cashback credited as 6 reward points per INR 200 spent online and 1.5% … 3 reward points per INR 200 offline." Dining/travel MCCs on the page include 5812, 5813, 5814, 4511, 4582, 4722, 7011, 3020 and the airline/hotel ranges 3501–3812. No points on EMI, utility, insurance, fuel, rent, wallet load, education, jewellery, government, hospitals, pharmacy, toll, telecom equipment, cash advance, passenger railways, automotive (full MCC list on the page). Forex 3.50%. Fuel ₹500–3,000, max ₹250 (Virtual ₹125). The sibling page /paisabazaar-rupay-credit-card was not read.
+- **POP-Club** (live page 14 Dec 2026): nil joining / ₹399 renewal (charged if the spend condition is not met; not for Lifetime Free); **10 POPcoins per ₹100 on e-commerce/online; 2 POPcoins per ₹100 on other transactions including UPI** (minimum transaction ₹100); POPcoins credited after the monthly statement and **expire 365 days after credit**; **1,500 extra POPcoins on crossing ₹1.5 lakh spend in an anniversary year** (annual fee waived; also applies to Lifetime Free cards); on payment of the ₹399 fee, 400 POPcoins. Fuel waiver: ₹400–5,000 / max ₹300 before 1 Jun 2026; **from 1 Jun 2026 ₹1,000–3,500, max ₹100 per cycle**. No POPcoins on fuel (5542, 5983, 5172, 5540), rent 6513 (max 5 rental transactions per 30 days), wallet 6540, government, marketing/advertising, ATM/cash advance 6011, utility 4900, insurance 6300, POI funding 6538, EMI, and (from 1 Jun 2026) education. Forex 3.50%. POPcoin redemption value: **Unverified**.
+- **FREO** (live page 14 Dec 2026): **"We are no longer accepting applications for YES BANK FREO Credit Card"**; existing holders can ask to be upgraded (1800-103-1212, yestouchcc@yes.bank.in). **"Unlimited 1% cashback"**; ₹399 / ₹399 with waivers on ₹10,000 within 30 days (first year) and ₹1,00,000 in the anniversary year (renewal); 1% fuel waiver ₹400–5,000, max ₹125. **No cashback on:** fuel, rent (MCC 6513, max 3 transactions in a rolling 30 days), wallet transfers, government MCC, ATM withdrawal, utility, cash advance, fees and charges, EMI. Valid only on personal spends. Forex 3.40%. The FREO experience guide was not downloaded.
+- **Finbooster** (live page 14 Dec 2026; partner BankBazaar): lifetime free (zero first-year and renewal fee); complimentary CreditStrong report. **Earn: 10 points per ₹200 on online dining (VISA MCC 5262, 5499, 5814; "5X"); 6 per ₹200 on online grocery/apparel (5411, 5812, 5699, 5964; "3X"); 2 per ₹200 on other retail spends (except fuel).** Fuel waiver cap ₹100 per cycle (range before 15 Jun 2026 ₹400–5,000). The exclusion list was widened on 15 Jun 2026 to add insurance, education, railways, toll, ferry and jewellery. Forex 3.50%. Point value/redemption: **Unverified**; its T&C, CreditStrong and usage-guide PDFs were not captured.
+- **AI Inside (and RuPay Virtual)** (live page 14 Dec 2026): lifetime free (zero first-year and renewal fee); **"Upto 3% assured cashback on spends"** (exact tiers and the corporate-employee eligibility terms **Unverified**); "Zero Foreign Currency Markup"; 1% fuel waiver; cashback not applicable on EMI transactions, fuel, fees and charges; eligibility: employees of specific corporates tied up with the service provider; existing YES cardholders not eligible; interest 3.99% p.m. Cash advance fee waived (MITC). Fuel ₹400–5,000, max ₹750 (Virtual ₹125). Sibling /ai-inside-rupay-credit-card not read.
+- **NIYO** (live page 14 Dec 2026): lifetime free; zero first-year and renewal fee; "Zero forex Markup"; 1% fuel waiver on ₹500–4,000, max ₹250. Niyo Coins are not given on international transactions or on fuel, rent 6513, wallet 6540, government, utilities 4900, telecom, education, jewellery, POI funding, cash, insurance and tolls. **Niyo coin earn rate and value: Unverified** (not on the page).
+- **Novio (and RuPay Virtual)** (live page 14 Dec 2026): lifetime free; **"5 novio coins per ₹100"** on POS, e-commerce and other third-party-app UPI transactions above ₹2,000 (MCC exclusion list attached on the page); coins redeemed inside the novio app, non-transferable; refunds or reversals may deduct coins and adjust milestone progress. Forex 3.50%. Fuel max ₹250 (Virtual ₹125). Domestic lounge needs ₹50,000 per quarter (new in Dec 2026 MITC). Fees and eligibility are not in the page text beyond "Lifetime Free"; coin value **Unverified**. Sibling /novio-rupay-credit-card not read.
+- **Max / Max (FD):** new in the 3 Dec 2026 MITC. Fees nil, forex 3.50%, finance charge 3.75% p.m. (FD variant), **no fuel surcharge waiver**, auto-debit failure fee waived, special late-fee rule for the FD variant. The live page (/max-credit-card) was only seen as a link on the hub and **was not read**; earn rates and features **Unverified**.
 
 ---
 
@@ -369,10 +417,14 @@ How each was read: **LIVE** = downloaded or opened on yes.bank.in on 14 Dec 2026
 
 **Product pages**
 - Credit cards hub (card list): https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards. **WAYBACK** snapshot 7 Nov 2026.
-- ACE page: https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ace-credit-card. **LIVE** browser capture, 14 Dec 2026. Only the figures relayed in the request were used (earn rates, 15 Jun 2026 exclusions, utility cap). I did not read the capture itself.
-- MARQUÉE: https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/marquee-credit-card. **WAYBACK**: page snapshot 8 Sep 2026; feature items from the yes.bank.in content system, snapshot 22 Oct 2025 (items updated 3 Jul 2024 – 11 Sep 2025).
-- **WAYBACK**, page description only: Select (snapshot 13 May 2026) and Elite+ (snapshot 13 Aug 2026), under https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/ (select-credit-card, elite-plus-credit-card).
-- Other pages (BYOC, Wellness, Wellness Plus, EMI, Uni, Paisabazaar, Anq Phi, POP-Club, FREO, Zagg, Klick, Finbooster, RuPay, Compare, Reserv, Private, Private Prime, Essence): live text was captured in browser runs that I could not open, so their contents are **not used**; their URLs sit under the same base path.
+- **LIVE, read in browser 14 Dec 2026** (page text as displayed; accordions not clicked; "Top Benefits" image carousels not captured). Base: https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/
+  - MARQUÉE (marquee-credit-card), Elite+ (elite-plus-credit-card), Select (select-credit-card), ACE (ace-credit-card), BYOC (byoc-credit-card), Wellness Plus (wellness-plus-cards), Wellness (wellness-cards), EMI Card (emi-credit-card), YES Essence (essence-credit-card)
+  - Co-brand / other: uni-credit-card, paisabazaar-credit-card, anq-phi-credit-card, pop-club-credit-card, freo-credit-card, zagg-credit-card, klick-credit-card, finbooster-card, rupay-credit-card, yes-prosperity-cashback-credit-card, yes-prosperity-cashback-plus-credit-card, ai-inside-credit-card, niyo-credit-card, novio-credit-card
+  - YES Private: https://www.yes.bank.in/personal-banking/yes-private-credit-card; YES Private Prime: https://www.yes.bank.in/personal-banking/yes-private/yes-private-prime; YES Private (NRI): https://www.yes.bank.in/personal-banking/nri/credit-cards/yes-private-credit-card; Reserv (NRI, the only Reserv page): https://www.yes.bank.in/personal-banking/nri/credit-cards/reserv-credit-card
+  - Page-shown document dates: Reserv NRI documents "Updated on 21 Dec, 2022"; YES Private NRI MITC "Updated on 03 Oct, 2024"; EMI Card Cardmember Agreement "Updated on 06 Oct, 2024". No other page showed a "last updated" date.
+- **Not read** (links seen on the hub only): yes-first-credit-card, max-credit-card, paisabazaar-rupay-credit-card, uni-rupay-credit-card, ai-inside-rupay-credit-card, novio-rupay-credit-card, yes-prosperity-rewards-credit-card.
+- Credit cards hub (card list): https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards. **WAYBACK** snapshot 7 Nov 2026 (the live hub was also opened in the browser run, 14 Dec 2026, for the link list).
+- Older MARQUÉE feature items (offer dates in the text above) came from the yes.bank.in content system via **WAYBACK**, snapshot 22 Oct 2025 (items updated 3 Jul 2024 – 11 Sep 2025). Where they conflict with the live page, the live page is shown as newer.
 
 **Value charts, reward & lounge documents** (all **LIVE** PDFs, base URL https://www.yes.bank.in/pdf?name=<file>, downloaded 14 Dec 2026; "created" is the PDF's own creation date)
 - Value Chart for MARQUEE Credit Card, created 20 Jan 2025: yesbank_marquee_credit_card.pdf
@@ -394,6 +446,7 @@ How each was read: **LIVE** = downloaded or opened on yes.bank.in on 14 Dec 2026
 - YES BANK Add-on Credit Cards T&C, version V_03_07052025 (created 7 May 2025): essenceadd_on_credit_card_revised_tnc.pdf
 
 **Other: not obtained (items using them are marked Unverified)**
+- Retried on 14 Dec 2026 with curl and a browser user agent (45 s timeout): all six timed out again; the browser run could not save them (3 MB download limit or 'not ready').
 - yb_essence_credit_card_value_chart_may_26.pdf, ybl_yes_bank_domestic_lounge_access.pdf, adityabirlahealthcentrelist_andwellnesssavercardbenefits.pdf, experience_guide_freo_credit_card_pdf.pdf, ybl_private_most_important_terms_and_conditions.pdf, ybl_fintech_mitc_2024.pdf. All under https://www.yes.bank.in/pdf?name=<file>. A retry with curl and a browser user agent timed out again.
 
 ---
