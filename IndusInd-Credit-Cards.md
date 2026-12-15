@@ -1,6 +1,6 @@
 # IndusInd Bank Personal Credit Cards: Reference Guide
 
-**Last updated:** 14 December 2026
+**Last updated:** 14 December 2026 (card list re-checked against the official landing page on 15 December 2026)
 **Primary source:** IndusInd Bank *Most Important Terms & Conditions (MITC)* for credit cards, PDF titled **"MITC-Premium Card Consolidated_13.10.2026"** (dated 13 Oct 2026, 14 pages)
 **Secondary sources:** IndusInd Bank product pages, card microsites, and "Important Updates" notices on `indusind.bank.in`, all read 14 Dec 2026
 
@@ -27,6 +27,9 @@
 | Legend / Legacy bonus points T&Cs | https://www.indusind.bank.in/in/en/personal/tnc-signature-legend-bonus-rewards-on-spends.html |
 | KrisFlyer conversion (400:100) | https://www.indusind.bank.in/in/en/personal/krisflyer-redemption-on-airlines-400x100.html |
 | Pay with Rewards (TWID) | https://www.indusind.bank.in/in/en/personal/cards/credit-card-pay-with-rewards.html |
+| Cards overview page (lists the Secured Credit Card / Credit Card Against FD), read 15 Dec 2026 | https://www.indusind.bank.in/in/en/personal/cards.html |
+| Secured Credit Card (Indus EasyCredit portal; page did not render any card details when read 15 Dec 2026) | https://induseasycredit.indusind.bank.in/customer/credit-card/secured-credit-card |
+| Press release: EazyDiner and IndusInd Bank launch a lifetime-free (RuPay) credit card, Aug 2026 | https://www.indusind.bank.in/in/en/about-us/mediabrand/FY/2026-2027/August/eazydiner-and-indusInd-bank-launch-a-lifetime-free-credit-card.html |
 
 ### How to read this guide
 
@@ -50,6 +53,8 @@
 7. **Reward points generally do not expire** while the card account is live (stated on the Legend, Pioneer Private and other pages, and on the credit-card landing page). Exceptions: **CRED** points (valid 24 months) and **EazyDiner** card points (expire at the end of every anniversary year) [Page].
 8. **Air accident insurance is gone:** From **21 Dec 2025**, the air accident insurance feature on IndusInd credit cards is discontinued [Update]. Some product pages still mention it ⚠️.
 9. **Business and corporate cards are not covered.** This matches the other bank files in this repo.
+10. **Secured card:** The credit-card landing page and the cards overview page list a **Secured Credit Card / Credit Card Against FD**, sold through the Indus EasyCredit portal (`induseasycredit.indusind.bank.in`). It has **no row in the MITC fee table**, but the MITC does refer to secured cards: "The Bank has the right to remove lien from the Fixed Deposit linked to secured credit card" [MITC] [Page]. See its own section in 3.4.
+11. **Landing-page fee labels can differ from the MITC:** the credit-card landing page tags **Platinum RuPay** and **Legend** as "Lifetime Free", while the MITC fee table lists joining fees of ₹10,000 and ₹5,000 for them. The MITC itself says actual fees are conveyed at application, so a card may be offered lifetime free under a promotion ⚠️ [MITC] [Page].
 
 ---
 
@@ -94,7 +99,7 @@ Applies to both revolving credit and cash advances.
 
 | Category | Fee | Trigger | Exempt cards | Since |
 |---|---|---|---|---|
-| **Rent via third-party merchants** | 1% + GST | Every transaction | Club Vistara Explorer, Avios Visa Infinite, Indulge, Celesta, Crest, Pioneer Private, Pioneer Heritage, Pioneer Legacy, Indus Solitaire, Platinum RuPay | — |
+| **Rent via third-party merchants** | 1% + GST | Every transaction | Club Vistara Explorer, Avios Visa Infinite, Indulge, Celesta, Crest, Pioneer Private, Pioneer Heritage, Pioneer Legacy, Indus Solitaire, Platinum RuPay | NA |
 | **Utilities** (MCC 4814, 4815, 4816, 4899, 4900) | 1% + GST on the **whole** cycle amount | Cumulative utility spends above **₹25,000** in a statement cycle | None listed | Statements from Oct 2024 |
 | **Wallet loading** (MCC 6538, 6540) | 1% + GST on the whole cycle amount | Above **₹20,000** in a cycle | None listed | Statements from Oct 2024 |
 | **Education via third-party apps/sites** (PhonePe, Paytm, NoBroker, etc.; MCC 8211, 8220, 8241, 8244, 8249, 8299) | 1% + GST on the whole cycle amount | Above **₹45,000** in a cycle | Pioneer Private, Pioneer Heritage, Pioneer Legacy | Statements from Jan 2025 |
@@ -215,13 +220,13 @@ On most cards these spends earn **0.70 RP per ₹100** instead of the normal rat
 | Platinum (Visa / Mastercard) | ₹0.40 | ₹0.60 | Page / Update (1 Mar 2024) |
 | Platinum RuPay | Not found in source | ₹0.60 (cut from ₹0.85 on 15 Dec 2024) | Page / Update |
 | Indus Solitaire | ₹0.50 | Not found in source | Page |
-| Tiger | ₹0.40 | — (4 RP = 1 KrisFlyer mile) | Page |
-| ePay Amex | ₹0.35 | — (3 RP = 1 air mile) | Page |
-| Platinum Aura Edge | ₹0.50 per savings point (or 0.5 airline mile) | — | Page |
+| Tiger | ₹0.40 | NA (4 RP = 1 KrisFlyer mile) | Page |
+| ePay Amex | ₹0.35 | NA (3 RP = 1 air mile) | Page |
+| Platinum Aura Edge | ₹0.50 per savings point (or 0.5 airline mile) | NA | Page |
 | EazyDiner Platinum | Not allowed | ₹0.20 (on EazyDiner app) | Page |
 | EazyDiner Signature | Not allowed | ₹0.10 ⚠️ (used in the bank's illustration only) | Page |
-| CRED RuPay | — | ₹1 (CRED flights/hotels, CRED Store, CRED Pay); ₹0.50 (card bill and utility payments in CRED) | Page |
-| Pinnacle, Nexxt, Pioneer Legacy | Not found in source | Not found in source | — |
+| CRED RuPay | NA | ₹1 (CRED flights/hotels, CRED Store, CRED Pay); ₹0.50 (card bill and utility payments in CRED) | Page |
+| Pinnacle, Nexxt, Pioneer Legacy | Not found in source | Not found in source | NA |
 
 ### 2.9 Airport lounges
 
@@ -255,7 +260,7 @@ Primary cardholders only. Limits are per calendar month and apply per person (if
 | Crest | 2 / month | 2 / month | **More than ₹50,000** (from 3 Dec 2026) |
 | Celesta | 1 / month | 1 / month | **More than ₹50,000** (from 3 Dec 2026) |
 | Pinnacle | 1 / month | 1 / month | ₹25,000 |
-| Tiger | 1 game **or** lesson per quarter | — | None |
+| Tiger | 1 game **or** lesson per quarter | NA | None |
 
 ---
 
@@ -482,6 +487,7 @@ Source: https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-
 | Item | Detail |
 |---|---|
 | Joining / annual fee | **Nil / Nil** (lifetime free) [MITC] [Page] |
+| RuPay variant | IndusInd's Aug 2026 press release announces a lifetime-free EazyDiner credit card on **RuPay** that can be linked to a UPI app to pay at any QR code and earn points; the headline cites savings of **₹21,495 a year** on eating out [Press release] |
 | Interest | 3.83% per month (46% p.a.) [MITC] |
 | Reward rate | **2 RP per ₹100**, except fuel, insurance, rent, utilities and government; **0.7 RP per ₹100** on insurance, rent, utilities and government; no points on fuel [Page] |
 | Redemption | **1 RP = ₹0.20**, on the EazyDiner app only; no cash credit; points expire at the end of every anniversary year [Page] |
@@ -513,7 +519,7 @@ Source: https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-cre
 
 | Item | Detail |
 |---|---|
-| Joining fee | **₹5,000** [MITC] |
+| Joining fee | **₹5,000** [MITC]. ⚠️ The credit-card landing page tags Legend as "Lifetime Free" [Page] |
 | Annual fee | **Nil** [MITC] |
 | Interest | 3.95% per month (47.4% p.a.) [MITC] |
 | Forex mark-up | **1.8%** [MITC] |
@@ -579,7 +585,7 @@ Source: https://www.indusind.bank.in/in/en/personal/cards/credit-card/platinum-r
 
 | Item | Detail |
 |---|---|
-| Joining fee | **₹10,000** per the MITC ⚠️ (looks high for this card; the page says only that there is a one-time joining fee) [MITC] |
+| Joining fee | **₹10,000** per the MITC ⚠️ (looks high for this card; the page says only that there is a one-time joining fee) [MITC]. ⚠️ Official sources conflict: the credit-card landing page tags it "Lifetime Free" and the card page carries a banner "Get Lifetime-Free Platinum RuPay Credit Card" (read 15 Dec 2026) [Page] |
 | Annual fee | **Nil** [MITC] |
 | Interest | 3.95% per month (47.4% p.a.) [MITC] |
 | Fees | Rent fee **not levied** on this card; forex 3.5%; DCC 2%; fuel fee above ₹30,000 per cycle [MITC] |
@@ -615,6 +621,17 @@ Source: https://www.indusind.bank.in/in/en/personal/cards/credit-card/epay-amex-
 | Other | 3-month Zomato Gold; Times Prime membership (₹1,199) on ₹2 lakh spends a year [Page] |
 | Lounges | Priority Pass not available [MITC] |
 
+#### Secured Credit Card (Credit Card Against FD)
+Source: https://induseasycredit.indusind.bank.in/customer/credit-card/secured-credit-card (linked from https://www.indusind.bank.in/in/en/personal/cards.html)
+
+| Item | Detail |
+|---|---|
+| What it is | A credit card backed by a fixed deposit, listed on the credit-card landing page and cards overview page as "Secured Credit Card" / "Credit Card Against FD" and applied for through the Indus EasyCredit portal [Page] |
+| MITC | No row in the MITC fee table. The MITC refers to secured cards only in saying the bank may remove the lien from the FD linked to a secured credit card [MITC] |
+| Joining / annual fee | ⚠️ Not confirmed officially |
+| Minimum FD, limit as % of FD | ⚠️ Not confirmed officially |
+| Network, rewards, interest, forex | ⚠️ Not confirmed officially (the portal page did not render any card details when read on 15 Dec 2026) |
+
 #### Samman RuPay Credit Card (government employees)
 Source: https://www.indusind.bank.in/in/en/personal/cards/credit-card/samman-credit-card.html
 
@@ -639,25 +656,26 @@ Source: https://www.indusind.bank.in/in/en/personal/cards/credit-card/samman-cre
 |---|---|---|---|
 | Pioneer Private | Nil | ₹25,000 (₹50,000 if downgraded from PIONEER Private) | ₹10 lakh spends |
 | Pioneer Heritage | ₹1,00,000 | ₹25,000 | ₹10 lakh spends |
-| Pioneer Legacy | ₹50,000 / ₹5,000 (LTF for Pinnacle Grande & Pioneer Legacy customers) | Nil | — |
+| Pioneer Legacy | ₹50,000 / ₹5,000 (LTF for Pinnacle Grande & Pioneer Legacy customers) | Nil | NA |
 | Indulge | ₹75,000 | ₹10,000 | ₹10 lakh spends |
 | Crest | ₹75,000 | ₹10,000 | ₹10 lakh spends |
 | Indus Solitaire | ₹30,000 | ₹10,000 | ₹10 lakh spends |
 | Celesta | ₹25,000 | ₹5,000 | ₹10 lakh spends |
 | Avios Visa Infinite | ₹10,000 | ₹5,000 | NA |
-| Pinnacle | ₹15,000 / ₹5,000 (LTF for Pinnacle Grande & Pioneer Legacy customers) | Nil | — |
-| Nexxt | ₹10,000 | Nil | — |
-| Platinum RuPay | ₹10,000 ⚠️ | Nil | — |
-| Legend | ₹5,000 | Nil | — |
+| Pinnacle | ₹15,000 / ₹5,000 (LTF for Pinnacle Grande & Pioneer Legacy customers) | Nil | NA |
+| Nexxt | ₹10,000 | Nil | NA |
+| Platinum RuPay | ₹10,000 ⚠️ (landing page: "Lifetime Free") | Nil | NA |
+| Legend | ₹5,000 ⚠️ (landing page: "Lifetime Free") | Nil | NA |
 | EazyDiner Signature | ₹2,999 | ₹2,999 | NA |
 | CRED RuPay | Nil | ₹499 (not for targeted LTF promos) | NA |
-| Jio-bp Mobility+ | ₹499 (only if < ₹10,000 spends in first 90 days) | Nil | — |
+| Jio-bp Mobility+ | ₹499 (only if < ₹10,000 spends in first 90 days) | Nil | NA |
 | Samman | Nil | ₹199 | ₹75,000 spends |
-| Tiger | Nil | Nil | — |
-| EazyDiner Platinum | Nil | Nil | — |
-| ePay Amex | Nil | Nil | — |
-| Platinum | Nil | Nil | — |
-| Platinum Aura Edge | Nil | Nil | — |
+| Tiger | Nil | Nil | NA |
+| EazyDiner Platinum | Nil | Nil | NA |
+| ePay Amex | Nil | Nil | NA |
+| Platinum | Nil | Nil | NA |
+| Platinum Aura Edge | Nil | Nil | NA |
+| Secured Credit Card (against FD) | ⚠️ Not in MITC | ⚠️ Not in MITC | NA |
 
 Add-on cards are **free** on every card. Pioneer Private allows only one add-on.
 
@@ -707,13 +725,15 @@ Add-on cards are **free** on every card. Pioneer Private allows only one add-on.
 
 1. **Rupee value per point** for Pinnacle, Nexxt and Pioneer Legacy; cash value for Platinum RuPay; value per **Smile** on Jio-bp.
 2. **Network** for Pioneer Private, Indulge and Solitaire (inferred from benefits, not stated).
-3. **Platinum RuPay joining fee** of ₹10,000 (as printed in the MITC; looks unusually high).
+3. **Platinum RuPay joining fee** of ₹10,000 (as printed in the MITC; looks unusually high). The landing page tags both Platinum RuPay and Legend (MITC joining fee ₹5,000) as "Lifetime Free", so the official sources conflict.
 4. **Lounges:** whether Pioneer Heritage, Pioneer Private, Avios and Tiger domestic visits are exempt from the Apr 2026 spend rule. Whether Crest's LoungeKey benefit ("valid till 31 Dec 2026") will be renewed. EazyDiner Signature and CRED domestic lounge access.
 5. **Indulge** welcome benefit.
 6. **TWID fee:** MITC (5%, ₹5 to ₹100) vs the Apr 2025 notice (₹10/₹15/₹20/₹50 slabs). MITC wins.
 7. **Avios milestone maximum:** the landing page says 36,000; the card page says 42,000 from the next anniversary cycle.
 8. **Insurance:** several pages still list air accident cover even though it was discontinued on 21 Dec 2025.
 9. **Fuel surcharge cap** for the Celesta/Pinnacle/Signature row (₹500), because of the PDF layout.
+10. **Secured Credit Card (against FD):** fees, minimum FD, limit as a share of the FD, network, rewards, interest and forex. It has no MITC fee row and its portal page shows no details.
+11. **EazyDiner Platinum RuPay:** the Aug 2026 press release body (beyond its headline and summary) could not be read, so its full benefit list is not cross-checked against the card page.
 
 ---
 

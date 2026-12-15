@@ -3,6 +3,7 @@
 **Last updated:** 14 December 2026
 **Primary source:** Standard Chartered India *Most Important Terms and Conditions* (MITC), **"Version November 2026"** (PDF last modified 7 Dec 2026): [MITC PDF](https://av.sc.com/in/content/docs/my-sc-estatement-csd-mitc.pdf)
 **Other official sources:** the SC India [Tariffs and Charges page](https://www.sc.bank.in/credit-cards/tariffs-and-charges/), each card's product page on `sc.bank.in` and its product T&C PDF (links in each card section). All were read on 14 Dec 2026.
+**Audit re-check (15 Dec 2026):** the [credit-cards landing page](https://www.sc.bank.in/credit-cards/) and the Tariffs and Charges page were re-read to confirm the card list. The [Priority Visa Infinite consolidated T&C](https://www.sc.bank.in/content/dam/sc/in/credit-cards/docs/in-consolidated-priority-visa-infinite-terms-conditions.pdf) (no date or version printed) and the Super Value Titanium and Priority Visa Infinite product pages were read to fill gaps. The MITC PDF could not be re-fetched on 15 Dec 2026 (the site refused automated access), so all MITC figures are as read on 14 Dec 2026.
 
 > Standard Chartered India has moved its website from `sc.com/in` to **`sc.bank.in`**. Old `sc.com/in` links redirect there. Many PDFs are still hosted on `av.sc.com/in/...` or `av.sc.bank.in/...`.
 
@@ -20,7 +21,7 @@
 
 ## 1. Important notes
 
-1. **Current lineup (11 cards):** Beyond, Ultimate, Priority Visa Infinite, Simply Cash (and its Simply Cash Enhanced variant), Rewards, EaseMyTrip, Smart, Platinum Rewards, Manhattan Platinum, Super Value Titanium, DigiSmart. Each has a live product page and a column in the November 2026 MITC fee table.
+1. **Current lineup (11 cards):** Beyond, Ultimate, Priority Visa Infinite, Simply Cash (and its Simply Cash Enhanced variant), Rewards, EaseMyTrip, Smart, Platinum Rewards, Manhattan Platinum, Super Value Titanium, DigiSmart. Each has a live product page and a column in the November 2026 MITC fee table. On 15 Dec 2026 the credit-cards landing page listed the other 10 cards (not Simply Cash), and the Tariffs and Charges fee table listed the same 10. No other current personal card was found.
 2. **Relationship-linked cards:** **Beyond** and **Priority Visa Infinite** are for Priority / Private Banking clients. **Simply Cash** is for Premium or Priority Banking clients who meet a salary or FUM test. If you lose the relationship status, SC may convert the card or block it [T&C].
 3. **Branch/phone-only cards:** The Ultimate, Rewards and Smart product pages say "Visit nearest branch or call contact center" to apply. They have no online application link.
 4. **Platinum Rewards is issued as an instant card only:** "currently SCB only issues instant cards for Platinum Rewards credit card." For the **Instant** Platinum Rewards card all fees are Nil and no supplementary cards are issued [MITC]. Instant variants charge **1.99%/month (23.88% p.a.)** interest [MITC].
@@ -163,7 +164,7 @@ For a claim to be eligible, you must have made at least one non-ATM spend of ₹
 - **Network:** Mastercard [Page].
 
 #### Standard Chartered Priority Visa Infinite Credit Card
-*Last updated: 14 Dec 2026. Sources: [Product page](https://www.sc.bank.in/credit-cards/priority-banking-visa-infinite/) · [MITC](https://av.sc.com/in/content/docs/my-sc-estatement-csd-mitc.pdf). SC doesn't link a product T&C PDF from this page.*
+*Last updated: 14 Dec 2026. Sources: [Product page](https://www.sc.bank.in/credit-cards/priority-banking-visa-infinite/) · [MITC](https://av.sc.com/in/content/docs/my-sc-estatement-csd-mitc.pdf) · [Consolidated T&C](https://www.sc.bank.in/content/dam/sc/in/credit-cards/docs/in-consolidated-priority-visa-infinite-terms-conditions.pdf) (no date printed; read 15 Dec 2026). The consolidated T&C covers lounge and golf only, not rewards.*
 
 - **Eligibility:** Priority Banking clients only [Page].
 - **Fees:** **Nil** joining, renewal and supplementary [MITC, Tariff]. "Complimentary for Priority relationship" [Page].
@@ -171,7 +172,9 @@ For a claim to be eligible, you must have made at least one non-ATM spend of ₹
   - ⚠️ No official point value, expiry, caps or exclusions are published.
 - **Forex:** 3.5% (the standard rate; this card isn't named in the 2% exception) [MITC, Page FAQ].
 - **Lounge [Page]:** 4 domestic visits per calendar quarter with the card. **2 international visits per month through Priority Pass for FUM-qualified clients.**
-  - ⚠️ The Priority Pass FUM threshold for this card isn't stated.
+  - **Domestic [T&C]:** 4 complimentary visits per calendar quarter at domestic terminals, through the Visa programme. Primary and supplementary cardholders each get their own allowance. A non-refundable ₹2 swipe is needed at entry.
+  - **Priority Pass [T&C, Page]:** complimentary membership (the USD 99 fee is waived). **2 free visits per card per month** for each primary and supplementary cardholder, if the **individual account FUM is ₹30 lakh** in the month of use and the card is active that month. Extra visits and all guest visits cost up to USD 35 each, billed in INR within 90 days. FUM includes savings and term deposits, investments, demat value, paid-up life premiums (excluding term and group plans) and Homesaver funds.
+- **Golf [T&C]:** each cardholder gets 2 complimentary games, 1 complimentary guest game and 1 complimentary coaching session (at least 30 minutes, 50 range balls) per month, at listed courses only. Convenience charges apply and must be paid with the SC card. Book at least 7 days ahead; cancel at least 2 days before play. The golf helpdesk moves from Aspire Lifestyles to Thriwe.
 - **Insurance:** see 2.4 (₹1 crore air accident, USD 25,000 overseas medical) [MITC].
 - **Network:** Visa.
 - **Notes:** The page's FAQ late-fee table and its "ATM withdrawals" slab table (₹100–₹800) don't match the current MITC (see 2.2 and 2.3). Use the MITC figures.
@@ -301,7 +304,7 @@ For a claim to be eligible, you must have made at least one non-ATM spend of ₹
 - **Rewards:** 1 RP per ₹150 on other spends [Page].
   - ⚠️ Point value and expiry aren't stated.
 - **Premium Banking clients:** complimentary card with complimentary Priority Pass membership [Page].
-  - ⚠️ Free visit entitlement isn't stated.
+  - **Lounge [Page FAQ]:** the Premium Super Value Titanium card gives **1 complimentary international lounge visit (outside India) per month** through Priority Pass, if you meet the Priority Pass FUM test of **₹15 lakh at an individual account level** or have a **monthly salary credit of ₹1.5 lakh or more** under the Premium Banking criteria. "There is no domestic lounge access on your credit card."
 - **Forex:** 3.5%. **Network:** Mastercard [Page].
 - ⚠️ The page's "Value chart" shows online/offline cashback (₹1,000/₹500 a month, ₹18,000 a year), which belongs to the Smart card. It appears to be a copy error on SC's page.
 
@@ -350,11 +353,11 @@ For a claim to be eligible, you must have made at least one non-ATM spend of ₹
 |---|---|---|
 | Beyond | Unlimited + 4 guests/yr (Visa) | Unlimited + 4 guests/yr |
 | Ultimate | 4 per quarter | 1/month if ₹20,000 spent the previous month |
-| Priority Visa Infinite | 4 per quarter | 2/month for FUM-qualified clients |
+| Priority Visa Infinite | 4 per quarter (Visa) | 2/month per card if individual FUM is ₹30 lakh |
 | Simply Cash | 2 per quarter (Mastercard) | 8 per year |
 | Rewards | 1 per quarter | — |
 | EaseMyTrip | 2 per year (since 15 Oct 2024) | Discontinued 15 Oct 2024 |
-| Super Value Titanium | — | PP membership for Premium Banking clients (free visits ⚠️ unverified) |
+| Super Value Titanium | None | Premium variant only: 1/month if FUM ₹15 lakh or salary ₹1.5 lakh/month |
 | Smart, Manhattan, Platinum Rewards, DigiSmart | — | — |
 
 ### Effective base reward rate (calculated from T&C point values)
@@ -407,18 +410,17 @@ Emirates World is mentioned only in the APR text (3.75%/month). Staff cards: "st
 
 1. **Point value and expiry** for Priority Visa Infinite, Manhattan Platinum and Super Value Titanium. **Expiry** for Ultimate, Rewards and Platinum Rewards.
 2. **Super Value Titanium** has no product T&C published (the page's T&C section is empty). All its figures come from the product page only.
-3. **Priority Visa Infinite** has no product T&C linked. Earn rates, lounge and the FUM threshold come from the page only, and caps and exclusions aren't published.
+3. **Priority Visa Infinite** reward terms: the consolidated T&C covers only lounge and golf. Earn rates come from the page only, and caps and exclusions aren't published. (The Priority Pass FUM threshold, ₹30 lakh, is now confirmed by the T&C and the page.)
 4. **Wallet loads**: whether they earn points isn't stated for any card.
 5. **DigiSmart** year-1 fee ("Full Fee" in the MITC) and the waiver month (MITC "previous" vs page "next").
 6. **Platinum Rewards** fee: the MITC table says ₹250/₹250 with a ₹60k waiver, but the MITC footnote says Instant Platinum Rewards (the only variant issued) is free, and the page says it's free if you spend ₹500 in 30 days.
 7. **Insurance hijacking cover**: the MITC table says USD 100, the Ultimate T&C text says USD 200.
-8. **Super Value Titanium Priority Pass** free visit count for Premium Banking clients.
-9. **Simply Cash** fuel surcharge waiver (not mentioned) and card network (inferred from the Mastercard lounge programme).
+8. **Simply Cash** fuel surcharge waiver (not mentioned on the T&C or the page) and card network (inferred from the Mastercard lounge programme; the page doesn't state it).
 
 ---
 
 ## 8. Disclaimer
 
-This guide summarises Standard Chartered India's **MITC (Version November 2026)**, the Tariffs and Charges page, and the product pages and product T&C PDFs on sc.bank.in, all read on 14 December 2026. SC revises fees, reward rates and benefits from time to time, and product pages can lag the MITC. **Always check the latest MITC and the card's own page, or ask SC customer care, before applying or making a spend decision.** All fees exclude 18% GST. This is not financial advice.
+This guide summarises Standard Chartered India's **MITC (Version November 2026)**, the Tariffs and Charges page, and the product pages and product T&C PDFs on sc.bank.in, all read on 14 December 2026, with the card list and some lounge details re-checked on 15 December 2026. SC revises fees, reward rates and benefits from time to time, and product pages can lag the MITC. **Always check the latest MITC and the card's own page, or ask SC customer care, before applying or making a spend decision.** All fees exclude 18% GST. This is not financial advice.
 
 *Compiled from official Standard Chartered Bank India sources. Not financial advice. Always verify the latest terms.*
