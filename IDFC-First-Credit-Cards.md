@@ -2,7 +2,7 @@
 
 **Last updated:** 14 December 2026
 **Primary source:** IDFC FIRST Bank *Most Important Terms and Conditions (MITC) – Credit Cards*, English, 32 pages. The PDF carries no version number. Its file metadata shows it was created 17 Nov 2026 and last modified **10 Dec 2026**. Downloaded 14 Dec 2026.
-**Secondary sources:** IDFC FIRST Bank card product pages, reward/cashback T&C PDFs, product guides and cardmember notices on `idfcfirst.bank.in`, all read 14 Dec 2026.
+**Secondary sources:** IDFC FIRST Bank card product pages, reward/cashback T&C PDFs, product guides and cardmember notices on `idfcfirst.bank.in`, all read 14 Dec 2026. Card list, lounge, SWYP, WOW! Black, Gaj: and Club Vistara details re-checked on 15 Dec 2026.
 
 > IDFC FIRST Bank's website now lives on **`idfcfirst.bank.in`**. The MITC and older documents still mention `idfcfirstbank.com`.
 
@@ -16,6 +16,9 @@
 | Credit cards landing page | https://www.idfcfirst.bank.in/credit-card |
 | Lounge access overview | https://www.idfcfirst.bank.in/credit-card/benefits/lounge-access |
 | Card Member Agreement | https://www.idfcfirst.bank.in/content/dam/IDFCFirstBank/PDF/Card-Member-Agreement.pdf |
+| Club Vistara IDFC FIRST product page (closure notice; read 15 Dec 2026) | https://www.idfcfirst.bank.in/credit-card/vistara-credit-card |
+| Club Vistara card closure communication | https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/Communication-for-Club-Vistara-Card-Closure-CS5.pdf |
+| Club Vistara cardmember notice (changes from 18 Jun 2026) | https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Vistara-Credit-Card-Communication-May-26.pdf |
 
 Card-specific T&C PDFs are linked in each card's **Sources** line below.
 
@@ -134,13 +137,13 @@ A 1% waiver on fuel transactions between **₹200 and ₹5,000**. The GST on the
 | FIRST EA₹N | FD-backed, RuPay | 499 | 499 | ₹1 lakh annual spends [Page]. ₹0 joining is a limited-period offer [Page] |
 | FIRST Power (HPCL) | Unsecured | 199 | 199 | ₹50,000 annual spends [Page] |
 | FIRST Power+ (HPCL) | Unsecured | 499 | 499 | ₹1.5 lakh annual spends [Page] |
-| FIRST SWYP | Unsecured | 499 | 499 | Not specified in official sources |
+| FIRST SWYP | Unsecured | 499 | 499 | No spend-based waiver. 2,000 RP (worth ₹500) if you spend ₹5,000 within 45 days of the annual fee levy; fee waived on a successful referral [Page] |
 | Hello Cashback | FD-backed | 1,000 | 1,000 | Full fee reversed at ₹2 lakh spends; ₹500 reversed at ₹1–2 lakh [T&C]. Page shows **₹0 joining (introductory offer)** |
 | FIRST WOW! Black | FD-backed | 750 | 750 | ₹1.5 lakh annual spends [Page] |
 | Ashva (metal) | Unsecured | 2,999 | 2,999 | No spend waiver. Renewal benefit of 7,500 RP if you spent ₹8 lakh in the previous year [Page] |
 | Diamond Reserve | Unsecured | 3,000 | 3,000 | ₹6 lakh annual spends [Page] |
 | IndiGo IDFC FIRST (dual card) | Unsecured or FD-backed | 4,999 (Nil on the FD-backed variant) | 4,999 | No spend waiver published |
-| Club Vistara IDFC FIRST | Closed to new applicants (see section 5) | 4,999 | 4,999 | — |
+| Club Vistara IDFC FIRST | **Closed: programme ended 30 Sep 2026** (see section 5) | 4,999 | 4,999 | — |
 | Mayura (metal) | Unsecured | 5,999 | 5,999 | No spend waiver. Renewal benefit of 7,500 RP at ₹8 lakh or 15,000 RP at ₹15 lakh [Page] |
 | Gaj: (metal) | Unsecured | 12,500 | 12,500 | **₹10 lakh** net eligible spends in the previous card year [MITC] |
 | FIRST Private (metal) | Invite only | 50,000 | 25,000 | None published |
@@ -251,9 +254,11 @@ For the Gaj: waiver, spends on the primary card, add-on cards and the linked FIR
   - 4 RP on online, offline and international spends
   - 1 RP on utilities, railways, FASTag and insurance
   - UPI: 3 RP above ₹2,000, 1 RP up to ₹2,000
-  - 1 RP = **₹0.50** on hotel and flight bookings in the app. The value elsewhere is not specified on the page.
+  - 1 RP = **₹0.50** on hotel and flight bookings in the app ("FIRST Rewards Gallery"), capped at 1,00,000 RP a month and 2,00,000 RP a year. **1 RP = ₹0.25 everywhere else** [Page, read 15 Dec 2026].
+  - Points can be redeemed only through the primary card [Page].
   - Bonus in the app: 16.7% on hotels, 10% on flights
 - **Exclusions:** Fuel, EMI and cash.
+- **Validity:** The page says "There is NO expiry date on the Reward Points" [Page]. ⚠️ The MITC's 24-month expiry clause names "FIRST WOW!" but does not name WOW! Black, so check with the bank.
 - **Lounge:** 4 domestic airport lounge visits a year, 1 per quarter [Page].
 - **Other:**
   - Golf: 4 rounds and 12 lessons a year.
@@ -274,7 +279,7 @@ For the Gaj: waiver, spends on the primary card, add-on cards and the linked FIR
   - Bonus 1% on hotel and flight bookings in the app
 - **Cap:** **₹500 per statement cycle** in total, including the bonus.
 - **Exclusions:** EMI, ATM cash, and UPI through third-party apps.
-- **Lounge:** Not specified in official sources.
+- **Lounge:** None. The product page describes no airport or railway lounge benefit, and the card isn't in the lounge-access page's table [Page, read 15 Dec 2026].
 - **Other:** No fuel surcharge waiver; no over-limit facility [MITC].
 - **Sources:** https://www.idfcfirst.bank.in/credit-card/quantum-plus-credit-card; https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/quantum-plus-cashback-terms-and-conditions.pdf
 
@@ -288,7 +293,7 @@ For the Gaj: waiver, spends on the primary card, add-on cards and the linked FIR
   - Cap: **₹500 per cycle**
   - Bonus in the app: 5% on hotels, 2% on flights, capped at ₹2,000 a month
 - **Exclusions:** EMI and cash. Reward redemption isn't available on this card.
-- **Lounge:** Not specified in official sources.
+- **Lounge:** None. The product page describes no airport or railway lounge benefit, and the card isn't in the lounge-access page's table [Page, read 15 Dec 2026].
 - **Other:** No fuel waiver; no over-limit. Replacing the digital card is free [MITC].
 - **Sources:** https://www.idfcfirst.bank.in/credit-card/secured-rupay-credit-card; https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-EARN-Cashback-Structure-TnC.pdf
 
@@ -307,7 +312,7 @@ For the Gaj: waiver, spends on the primary card, add-on cards and the linked FIR
 - **Caps:** Online cashback ₹1,000 a cycle; total ₹1,500 a cycle [Page].
 - **Exclusions:** Fuel, ATM cash, EMI, and UPI through third-party apps.
 - **Credit timing:** Cashback is credited the day after the payment due date, only if the Minimum Amount Due is paid.
-- **Lounge:** Not specified in official sources.
+- **Lounge:** None. The product page describes no airport or railway lounge benefit, and the card isn't in the lounge-access page's table [Page, read 15 Dec 2026].
 - **Other:** Fuel waiver ₹100 a cycle; personal accident cover ₹2 lakh; lost card cover ₹25,000; roadside assistance 4 times a year; no over-limit [Page][MITC].
 - **Sources:** https://www.idfcfirst.bank.in/credit-card/hello-cashback-credit-card; https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/Hello-Cashback-Terms-and-Conditions.pdf
 
@@ -340,7 +345,10 @@ For the Gaj: waiver, spends on the primary card, add-on cards and the linked FIR
 - **Sources:** https://www.idfcfirst.bank.in/credit-card/hpcl-power-fuel-credit-card; https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/FIRST-Power-plus-Product-Guide-26th-Sept.pdf
 
 ### 4.12 FIRST SWYP
-- **Fee:** ₹499 joining and ₹499 a year [MITC]. No annual fee waiver is published.
+- **Fee:** ₹499 joining and ₹499 a year [MITC]. The card is dispatched only after the ₹499 + GST joining fee is paid [Page].
+  - No spend-based annual fee waiver. From the second year, spending ₹5,000 within 45 days of the annual fee levy earns 2,000 RP (worth ₹500) [Page].
+  - Referrals: the page says one successful referral waives the annual (subscription) fee, and an FAQ says it waives the joining fee. ⚠️ Another section describes it as ₹499 cashback instead [Page].
+  - ⚠️ A "limited period offer" on the page shows joining and annual fees of ₹199 + GST. The MITC says ₹499.
 - **How it works:** Pay the Total Amount Due in full, or convert purchases or the statement balance to EMI for a flat monthly fee. No revolving credit. Late fee is 15% of the Total Amount Due, up to ₹6,000 [MITC].
 - **Rewards:** Monthly milestones, not incremental [Page]:
 
@@ -359,7 +367,7 @@ For the Gaj: waiver, spends on the primary card, add-on cards and the linked FIR
   - Bonus in the app: 25% on hotels, 12% on flights, capped at 8,000 RP a month [T&C].
 - **Lounge:**
   - 4 railway lounge visits per quarter with ₹20,000 spent in the previous month.
-  - ⚠️ The page also lists "4 complimentary Domestic Airport Lounge access" in a benefit-value table. Spend conditions for this are not specified.
+  - No regular airport lounge benefit. The "4 complimentary Domestic Airport Lounge access" on the page is a **referral reward**, given at 10 successful referrals [Page, read 15 Dec 2026].
 - **Other:** 25% off movies up to ₹100 a month; fuel waiver ₹200; personal accident cover ₹2 lakh.
 - **Sources:** https://www.idfcfirst.bank.in/credit-card/swyp-emi-credit-card; https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/SWYP-CC-Rewards-Structure-TnC.pdf
 
@@ -462,7 +470,7 @@ For the Gaj: waiver, spends on the primary card, add-on cards and the linked FIR
 - **Redemption:** **1 RP = ₹1** on hotel and flight bookings in the app ("Tripstacc"); ₹0.25 on vouchers, products and pay-with-points. That makes up to 33.33% back on app hotel bookings.
 - **Exclusions:** Fuel, EMI, fees and GST, Loan on Card, balance transfer, cash, transactions under ₹150, and authorised-then-reversed transactions.
 - **Validity:** Never expire [Notice].
-- **Lounge:** 4 domestic visits per quarter (including 1 guest) and 4 international visits per quarter, plus railway lounges [Page]. A spend condition is not specified on the page.
+- **Lounge:** 4 domestic visits per quarter (including 1 guest) and 4 international visits per quarter (international through a DreamFolks card; some need prebooking), plus 4 railway lounge visits per quarter [Page]. Spend condition: "The lounge benefit can be availed in the next calendar month by spending ₹20,000 or more in the current calendar month" [Page FAQ, read 15 Dec 2026].
 - **Other:**
   - Up to 24 golf rounds or lessons a year (1 a month at ₹20,000, 2 at ₹40,000, in the previous cycle).
   - Trip cancellation up to ₹50,000; travel insurance up to USD 1,200.
@@ -508,7 +516,7 @@ For the Gaj: waiver, spends on the primary card, add-on cards and the linked FIR
   - 3,000 BluChips on ₹1 lakh spends within 90 days.
   - 5,000-BluChip vouchers at ₹2 lakh, ₹5 lakh, ₹8 lakh, ₹10 lakh and ₹12 lakh of annual spends (up to 25,000 a year).
   - Vouchers are valid for 6 months.
-- **Lounge:** Not specified in official sources.
+- **Lounge:** None described. The product page describes no airport lounge benefit for this card [Page, read 15 Dec 2026].
 - **Other:** Golf: 4 rounds and 12 lessons a year; trip cancellation up to ₹25,000 a year; travel and air accident insurance; no redemption fee; no fuel waiver.
 - **Sources:** https://www.idfcfirst.bank.in/credit-card/indigo-credit-card; https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/IndiGo-Product-Guide.pdf
 
@@ -550,7 +558,7 @@ For the Gaj: waiver, spends on the primary card, add-on cards and the linked FIR
 
 | Card | Status | Basis |
 |---|---|---|
-| Club Vistara IDFC FIRST | **Closed to new applicants (likely).** Still in the MITC fee table at ₹4,999, but it has no product page: its URLs returned HTTP 500 on 14 Dec 2026, and it isn't on the cards landing page | ⚠️ No official discontinuation notice found |
+| Club Vistara IDFC FIRST | **Closed.** The programme ended on **30 Sep 2026** after the Vistara and Air India merger (first announced to cardholders in Jan 2026). The card can't be used for transactions from **1 Oct 2026**. Cards with no dues were closed from 1 Oct 2026; cards with a balance or running EMI stay open until cleared, with statements, dues and bureau reporting continuing. Linked standing instructions stop. Maharaja Points earned up to 30 Sep 2026 move to the linked Air India Maharaja Club account. No replacement card is offered. Still in the MITC fee table at ₹4,999 joining and ₹4,999 a year. It isn't on the cards landing page, and no Air India co-brand card from IDFC FIRST was found | Closure communication; product page [both read 15 Dec 2026]; MITC |
 | Employee Credit Card | Internal (bank staff only), lifetime free | MITC |
 | FIRST Family | Named only in the MITC's reward-validity clause. No fee row and no product page | MITC |
 | Business cards (Business Max, Business Multiplier, Micro Enterprise, Corporate/Purchase) | Excluded: not personal cards | Landing page |
@@ -566,8 +574,12 @@ For the Gaj: waiver, spends on the primary card, add-on cards and the linked FIR
 5. **IndiGo FD minimum:** ₹50,000 vs ₹1,00,000, both on the same page.
 6. **Wealth fuel waiver:** ₹300 [MITC] vs "₹400, revised to ₹300" [Page].
 7. **Power/Power+ caps:** These come from product guides dated 2024. No newer official reward T&C was found.
-8. **Not published:** SWYP annual fee waiver; the Select golf allowance; lounges on IndiGo, Quantum+, EA₹N and Hello Cashback; the WOW! Black non-travel redemption value; the Gaj: lounge spend condition.
+8. **Not published:** The Select golf allowance (the page says only "Complimentary golf rounds and lessons", re-checked 15 Dec 2026). Filled on 15 Dec 2026 from product pages: SWYP fee benefits, the WOW! Black non-travel redemption value, the Gaj: lounge spend condition, and the absence of lounge benefits on IndiGo, Quantum+, EA₹N and Hello Cashback.
 9. **MITC versioning:** The MITC has no version number or date on its pages. The date here comes from the PDF metadata.
+10. **SWYP fees:** ₹499 joining and annual [MITC] vs a "limited period offer" of ₹199 + GST on the page. The referral benefit is described as a fee waiver in one place and as ₹499 cashback in another.
+11. **WOW! Black point expiry:** The page says points never expire. The MITC's 24-month clause names FIRST WOW! but not WOW! Black.
+12. **Club Vistara page:** The closed card's page still shows a 2.99% forex markup and 0.75% to 3.5% monthly interest. The MITC (10 Dec 2026) says forex is NIL on all cards and gives 0.71% to 3.85% a month. The card can no longer be used, so this matters only for old statements.
+13. **Lounge spend conditions:** The lounge-access overview page attaches the ₹20,000 monthly spend only to Wealth, Select and Power+, while its FAQ says it applies generally. The Ashva, Mayura and Gaj: product pages state the ₹20,000 condition.
 
 ---
 

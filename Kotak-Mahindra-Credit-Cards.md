@@ -6,6 +6,7 @@
 - Key Fact Statements (KFS), one per card, listed on the [MITC and CA page](https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/mitc-and-ca.html) (links per card below)  
 - MCC lists for fees, rewards exclusions, milestones and fee waivers: [List of MCCs (PDF)](https://www.kotak.bank.in/content/dam/Kotak/gsfcfiles/credit-cards/list-of-mccs-with-respect-to-revised-fees-and-rewards_june_01_2025.pdf)  
 - Card product pages on kotak.bank.in (and kotak811.com / kotak811.bank.in for the 811 cards), read 14 Dec 2026  
+- Audit check (15 Dec 2026) against the [credit cards listing page](https://www.kotak.bank.in/en/personal-banking/cards/credit-cards.html) and the MITC fee table. Extra official pages read for this check: [Zen value chart](https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/zen-signature-credit-card/value-chart.html) · [White card 1 Apr 2026 change notice (Kotak mailer)](https://images.kotak.bank.in/bank/mailers/2026/files/WhiteFees&Charges.html) · [Myntra Kotak FAQ](https://www.kotak.bank.in/en/get-help/myntra-kotak-credit-card-faq.html)  
 
 > Kotak's website now lives at **kotak.bank.in**. Old kotak.com links redirect there.
 
@@ -13,6 +14,7 @@
 - **[MITC]** = figure comes from the 1 Dec 2026 MITC. This wins over everything else when sources differ.
 - **[KFS]** = from that card's Key Fact Statement.
 - **[Page]** = from the card's product page. The MITC says reward rates, caps and MCC exclusions are defined on the product pages, so rewards and lounge details are mostly [Page].
+- **[Notice]** = from an official Kotak change notice (on kotak.bank.in or images.kotak.bank.in) linked from the product page.
 - **⚠️ Unconfirmed / Conflict** = not stated in any official Kotak source, or two official sources disagree. Check with Kotak (1800 4100) before relying on it.
 
 **Important notes**
@@ -197,14 +199,16 @@
 | ₹12 lakh | ₹8,000 | ₹27,000 |
 
 - **Redemption:** 1 Reward Point = ₹1 on the catalogue; ₹0.70 as cashback. Maximum ₹27,000 per year; balance resets on the card anniversary and stays valid for 90 days after it [Page].
-- **Change dated 1 Apr 2026:** the page says the milestone calculation and the lounge programme changed from 1 Apr 2026, but the linked details were not retrievable ⚠️.
-- **Lounge:** 8 domestic visits (2 per quarter) and Priority Pass membership (worth US$99) with 4 international visits per year; primary holder only; guests and extra visits US$35; US$1 validation charge auto-reversed [Page].
+- **Change from 1 Apr 2026 (Kotak notice linked from the product page):** spends on **transportation and education** categories no longer count towards White Pass milestone benefits (eligible merchants identified by MCC) [Notice].
+- **Lounge:** 8 domestic visits (2 per quarter) and Priority Pass membership (worth US$99) with 4 international visits per year; primary holder only; guests and extra visits US$35; US$1 validation charge auto-reversed [Page]. **From 1 Apr 2026:** spend **₹1,00,000 or more in a calendar quarter** to be eligible for 2 complimentary lounge visits in the next quarter (e.g. Jan to Mar 2026 spends unlock Apr to Jun 2026). The notice does not split these between domestic and international ⚠️ [Notice].
 - **Other:** Forex 3.5%; rent fee 2%; utility fee above ₹75,000 per cycle; fuel fee above ₹50,000 per cycle; fuel SFW ₹500–₹7,500, up to ₹3,500 per anniversary year; railway SFW; eligible age 28–60 [MITC][Page].
-- **Sources:** [Product page](https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/white-credit-card.html) · [KFS](https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/KFS-White.pdf)
+- **Sources:** [Product page](https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/white-credit-card.html) · [KFS](https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/KFS-White.pdf) · [1 Apr 2026 change notice](https://images.kotak.bank.in/bank/mailers/2026/files/WhiteFees&Charges.html)
 
-#### Kotak Infinite Credit Card (invite only, Private Banking clients)
+#### Kotak Infinite Credit Card (invite only, Private Banking clients; discontinued for new sourcing)
+- **Status:** The product page disclaimer says "We have discontinued Wealth Infinite Credit Card for new sourcing" and that the information is "displayed for existing cardholders only" [Page]. The cards listing still shows it without a discontinued tag.
 - **Fee:** NIL joining and annual; add-on waived [MITC]. Minimum credit limit ₹10 lakh [Page].
 - **Rewards:** Points earned per ₹125 [MITC]. **Earn rate not published** ⚠️. Page: 800 bonus Reward Points (worth ₹800) every month (interim feature, in lieu of 2 free PVR tickets) [Page].
+- **Redemption:** 1 Reward Point = 2 Air Miles. For airline tickets, merchandise or mobile recharge, points are first converted to Easy Points (1 Reward Point = 1 Easy Point). Other options listed: cash, movie tickets, luxury brand vouchers, pay with points at merchant outlets. Cash value per point is not stated ⚠️ [Page].
 - **Lounge:** 4 complimentary domestic visits per quarter [Page].
 - **Other:** Forex 2%; personalised card design; 2 complimentary golf rounds a month (plus a round for two friends once a quarter); concierge; fuel SFW ₹400–₹7,500, up to ₹4,500 (page says "per calendar year", MITC says anniversary year); railway SFW; exempt from rent, utility, wallet, gaming, fuel, education, toll, railway and redemption fees [Page][MITC].
 - **Sources:** [Product page](https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/wealth-management-infinite-credit-card.html) · [KFS](https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/Kotak-Infinite-Credit-Card.pdf)
@@ -226,7 +230,7 @@
 - **Rewards:** 5 Air Miles per ₹100 on flights and hotels via Kotak Unbox (capped at **15,000 per statement cycle**); **2 per ₹100** on other purchases. No miles on utility/telecom, insurance, education, government, rent, fuel, wallet, EMI, online gaming, cash advance, international spends [Page].
 - **Welcome / renewal:** 2,500 Air Miles each [Page].
 - **Redemption:** 1 Air Mile = ₹1 on flights and hotels; partner transfer; minimum 200 miles; up to 80% of booking; minimum 1,000 to transfer [Page].
-- **Lounge:** 2 international (Priority Pass) + 4 domestic per year (max 2 per quarter) for primary holder [Page].
+- **Lounge:** 2 international (Priority Pass) + 4 domestic per year (max 2 per quarter) for primary holder. The page states no spend condition for either [Page].
 - **Other:** Forex 2%; fuel SFW ₹400–₹7,500, ₹4,500 per anniversary year [MITC][Page].
 - **Sources:** [Product page](https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/kotak-air-plus-credit-card.html) · [KFS](https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/Key-fact-statement-kfs-kotak-air-plus-cc.pdf)
 
@@ -245,7 +249,7 @@
 - **Welcome / renewal:** 4,000 BluChips voucher + 6E Eats voucher on joining, and the same on each renewal [Page].
 - **Milestones (anniversary year):** four vouchers of 4,000 BluChips each at ₹1.5 lakh, ₹4 lakh, ₹7.5 lakh and ₹12 lakh spend (up to 16,000) [Page].
 - **Validity:** BluChips have lifetime validity; vouchers expire 6 months from issue [Page].
-- **Lounge:** 2 domestic visits per calendar quarter (8 per year); spend condition not stated ⚠️ [Page].
+- **Lounge:** 2 domestic visits per calendar quarter (8 per year). The page FAQ says "There is no eligibility criterion for lounge access on the card", so no spend condition applies [Page].
 - **Other:** Forex 3.5%; utility fee above ₹75,000 and fuel fee above ₹50,000 per cycle [MITC].
 - **Sources:** [Product page](https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/indigo-xl-credit-card.html) · [KFS](https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/kfs-indigo-kotak-xl-new.pdf)
 
@@ -265,7 +269,7 @@
 - **Rewards:** **10 Zen Points per ₹150** on shopping (apparels, lifestyle goods, departmental stores, jewellery); **5 per ₹150** on all other spends. **Capped at 6,500 points per billing cycle** across all transactions [Page].
 - **Caps by category (from 1 Jun 2025):** education and insurance up to ₹70,000 per cycle each; utility up to ₹50,000; government up to ₹40,000. **No points** on wallet load, fuel, rent, online skill-based gaming, EMI [Page].
 - **Milestones:** 7,500 Zen Points at ₹3 lakh annual spend and another 7,500 at ₹6 lakh [Page].
-- **Redemption value of a Zen Point:** not stated on the page ⚠️.
+- **Redemption value of a Zen Point:** cash value **₹0.20 per Zen Point from 1 Jun 2025** (revised from ₹0.25); minimum 2,000 Zen Points for cash value redemption. Voucher / catalogue values and point validity are not stated ⚠️ [Page: value chart].
 - **Lounge:** domestic 2 per quarter, unlocked by **₹75,000+ spend in the previous quarter**; international 3 per calendar year via Priority Pass (primary only; US$1 validation; US$35 per guest and after the free visits) [Page].
 - **Other:** Forex 3.5%; fuel SFW ₹500–₹5,000, ₹3,500 per year; railway SFW [MITC][Page].
 - **Sources:** [Product page](https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/zen-signature-credit-card.html) · [KFS](https://www.kotak.bank.in/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-zensignature.pdf)
@@ -375,6 +379,9 @@
 | **PVR Gold / PVR Platinum** | NIL / ₹499 (Gold), NIL / ₹999 (Platinum); add-on ₹299 | Gold: 1 ticket at ₹10,000 or 2 at ₹15,000 monthly spend; Platinum: 2 tickets at ₹10,000; tickets worth up to ₹400; 20% off F&B, 5% off tickets [Page][MITC] |
 | **Essentia Platinum** | ₹1,499 / ₹749; add-on ₹299 | 10 Saving Points per ₹100 at departmental and grocery stores (max 500 points per cycle) [Page][MITC] |
 
+### Withdrawn co-brand no longer in the MITC fee table
+- **Myntra Kotak Credit Card:** not in the 1 Dec 2026 MITC fee table and not on the cards listing; its old product URL now redirects to the cards listing page. Kotak's [Myntra Kotak FAQ page](https://www.kotak.bank.in/en/get-help/myntra-kotak-credit-card-faq.html) is still live and gives the last published terms: joining fee ₹500, annual fee ₹500, annual fee waived on ₹2,00,000 spend in the previous anniversary year; 7.5% instant discount on Myntra app / website (capped at ₹750 per transaction); 5% cashback on Swiggy, Swiggy Instamart, Cleartrip, PVR and Urban Company (capped at ₹1,000 per billing cycle); 1.25% unlimited cashback on other spends (fuel, rent, wallet recharges, EMI and cash advances excluded); 1% fuel surcharge waiver from ₹500 per transaction, up to ₹3,500 [FAQ page]. The page carries no discontinuation notice, so whether existing cards still run on these terms is ⚠️ not confirmed.
+
 ### Variants named in the MITC with no current product page or KFS (status unconfirmed ⚠️)
 - **Zepto Kotak Credit Card:** ₹899 joining and annual; waiver ₹3 lakh in an anniversary year; add-on ₹199; 3.75% interest; utility fee above ₹35,000 and fuel fee above ₹25,000 per cycle; no redemption fee. No product page or KFS found; the cards page only shows a Zepto merchant offer.
 - **Fortune Gold:** NIL / NIL, add-on ₹299; KFS exists ([KFS](https://www.kotak.bank.in/content/dam/Kotak/Customer-Service/others/key-fact-statement-fortune-credit-card.pdf)); interest-free cash advance feature ends 10 Jan 2027.
@@ -393,11 +400,12 @@
 7. **Fuel surcharge waiver period:** pages for Kotak 811, Infinite and NRI Royale say "calendar year"; MITC says anniversary year. NRI Royale page range ₹500–₹3,000 vs MITC ₹500–₹5,000.
 8. **Air+ Prime voucher value:** page says 1 Air Mile = ₹5 for vouchers (Air and Solitaire pages say ₹0.50); likely a typo.
 9. **Cashback+ vs Prime redemption:** Cashback+ minimum 100 points (500 from 1 Dec 2026); Prime page says multiples of 400.
-10. **White cards:** The page mentions a 1 Apr 2026 change to milestone calculation and lounge programme, but the details were not retrievable. White Reserve's White Pass milestone table is not published. The guest-charge date "w.e.f. 01st October" has no year.
-11. **Not published / unknown:** Private (rewards, lounge); Infinite earn rate; Zen point value; Air+ and IndiGo Premium domestic lounge spend conditions; super.money Myntra cap; Cashback+ / League / UPI RuPay lounge (none stated).
-12. **No KFS found** for Kotak 811 and NRI Royale Signature on the MITC and CA page.
-13. **Listing status:** the cards page shows "Apply Now" for Cashback+, League Platinum, Air, Air+, IndiGo, IndiGo Premium, IndianOil, PVR INOX, UPI RuPay, super.money and Dream Different. Private, Solitaire, White Reserve, Infinite, White, Zen, Kotak 811 and NRI Royale show only "Know More" and are not tagged discontinued. Treat these as "listed" rather than confirmed open for applications.
+10. **White cards:** The 1 Apr 2026 White change is now filled from Kotak's notice (transportation and education excluded from White Pass milestones; ₹1,00,000 quarterly spend unlocks 2 lounge visits next quarter), but the notice does not say whether those 2 visits are domestic, international or both, or how it interacts with the Priority Pass 4 visits still on the page. White Reserve's White Pass milestone table is not published. The guest-charge date "w.e.f. 01st October" has no year.
+11. **Not published / unknown:** Private (rewards, lounge: the page only says to contact the Relationship Manager); Infinite earn rate and cash value per point; Zen voucher / catalogue value and point validity; Air+ lounge spend condition (page states none); super.money Myntra cap (the kotak811.bank.in page did not render text when re-read on 15 Dec 2026); Cashback+ / League / UPI RuPay lounge (none stated).
+12. **No KFS found** for Kotak 811 and NRI Royale Signature on the MITC and CA page (only a Royale Signature KFS is listed). Zepto Kotak and Myntra Kotak have no KFS listed either.
+13. **Listing status:** the cards page shows "Apply Now" for Cashback+, League Platinum, Air, Air+, IndiGo, IndiGo Premium, IndianOil, PVR INOX, UPI RuPay, super.money and Dream Different. Private, Solitaire, White Reserve, Infinite, White, Zen, Kotak 811 and NRI Royale show only "Know More" and are not tagged discontinued. Treat these as "listed" rather than confirmed open for applications. **Infinite's own product page says it is discontinued for new sourcing**, although the listing does not tag it.
 14. **Future-dated MITC changes** (10 Jan 2027, 1 Jan 2027, 20 Dec 2026, 1 Dec 2026) are not yet in force on 14 Dec 2026, except those dated before that day.
+15. **Myntra Kotak:** absent from the MITC and the listing; only the FAQ page with old terms remains. Status of existing cards not confirmed.
 
 ---
 

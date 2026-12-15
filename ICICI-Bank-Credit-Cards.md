@@ -2,7 +2,7 @@
 
 **Compiled:** 14 December 2026
 **Primary source:** ICICI Bank *Most Important Terms and Conditions (MITC)*, **"Last updated on Dec 11, 2026"** (English, 55 pages)
-**Secondary sources:** ICICI Bank product pages on `icici.bank.in`, read 14 Dec 2026 (stored copies dated 17 Nov to 14 Dec 2026)
+**Secondary sources:** ICICI Bank product pages on `icici.bank.in`, read 14 Dec 2026 (stored copies dated 17 Nov to 14 Dec 2026). Audit additions (Alumni card, Parakram, NRI cards, Times Black milestones) from product pages read 15 Dec 2026.
 
 > ICICI Bank has moved its website from `icicibank.com` to **`icici.bank.in`**. Old `icicibank.com` links redirect there.
 
@@ -16,6 +16,12 @@
 | Credit cards landing page | https://www.icici.bank.in/personal-banking/cards/credit-card |
 | Documents hub (MITC and T&Cs) | https://www.icici.bank.in/personal-banking/cards/credit-card/documents |
 | Rewards programme FAQs | https://www.icici.bank.in/personal-banking/cards/credit-card/credit-card-services/rewards/faqs |
+| Alumni Credit Card page (read 15 Dec 2026) | https://www.icici.bank.in/personal-banking/cards/credit-card/alumni-credit-card (also https://www.icici.bank.in/campus-power/alumni-credit-card) |
+| Parakram Credit Card page (read 15 Dec 2026) | https://www.icici.bank.in/personal-banking/cards/credit-card/parakram-cards/parakram |
+| Times Black page (read 15 Dec 2026) | https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card |
+| 1838 Reserve page (read 15 Dec 2026) | https://www.icici.bank.in/personal-banking/cards/credit-card/1838-reserve-icici-credit-card |
+| NRI credit cards page (read 15 Dec 2026) | https://www.icici.bank.in/nri-banking/cards/credit-card |
+| RuPay credit cards page (read 15 Dec 2026) | https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card |
 
 ### How to read this guide
 
@@ -187,7 +193,7 @@ Only RuPay credit cards can be linked to UPI. Merchant (P2M) payments only; no p
   - No points on fuel, rent, wallets or EMI [MITC].
 - **Forex:** **0%** [MITC]. Interest **1.67%/month (20% p.a.)** [MITC]. Cash advance fee Nil [MITC].
 - **Other benefits:** Fast-track security at select international airports, Quorum Club, visa services, concierge, Harrods Gold, Accor+ Explorer, 1% fuel waiver [Page]. The page also says late fee and ATM fee are Nil.
-- **Lounge:** ⚠️ Not stated on the page.
+- **Lounge:** ⚠️ Not stated on the page. The page's only airport benefit is fast-track security: two entries at select international airports for the primary cardholder and one guest [Page].
 - **Network:** Visa (with Times Internet) [Page].
 
 #### Times Black ICICI Bank Credit Card
@@ -197,7 +203,12 @@ Only RuPay credit cards can be linked to UPI. Merchant (P2M) payments only; no p
   - Capped at 5,000 RP per cycle on utilities, insurance, education and government [MITC].
   - No points on fuel, rent or EMI [Page].
 - **Point value:** up to ₹1; statement credit 1 RP = ₹0.40 [Page]. Redemption fee Nil [MITC].
-- **Milestones:** Through the Times Black app, redeemable only after the fee is paid and the spend threshold is crossed. ⚠️ Amounts not listed on the page.
+- **Milestones:** Through the Times Black app, redeemable only after the fee is paid and the spend threshold is crossed; accessible in the app for six months from ICICI's notification [Page]. Spend-linked benefits listed on the page [Page]:
+  - ₹2 lakh: Klook international experiences and activities
+  - ₹5 lakh: WeWork day passes (India) or airport transfers (Thumby Aviation, Avis or Indian Travel House)
+  - ₹10 lakh: Tata CLiQ Luxury gift card
+  - ₹20 lakh: one night's stay at Ayatana or Lohono
+  - ⚠️ Voucher values are not stated on the page.
 - **Lounge:** **Unlimited** international (Priority Pass) for primary and Plus cardholders; unlimited domestic [Page].
 - **Forex:** **1.49%** [MITC]. Cash advance fee Nil [MITC].
 - **Other:** Zomato Gold, Elite Club dining, up to ₹12,000 refund of cancellation charges on domestic flights and hotels, 1% fuel waiver at all pumps [Page].
@@ -375,9 +386,23 @@ Only RuPay credit cards can be linked to UPI. Merchant (P2M) payments only; no p
 - **Insurance:** ₹2 lakh personal accident, up to ₹20 lakh air accident [Page].
 - **Forex:** 3.5% [MITC].
 
-#### ICICI Bank Parakram Credit Card
-- **Fees:** Lifetime free. Add-on ₹199 [MITC]. Earns points on fuel [MITC].
-- ⚠️ No separate product details on the official page.
+#### ICICI Bank Parakram Credit Card (defence and paramilitary)
+- **Fees:** Lifetime free (Nil joining and annual). Add-on ₹199 [MITC, Page].
+- **Rewards:** **5 RP per ₹100 at grocery stores, department stores and CSD canteens**; 1 RP per ₹100 on other domestic spend; max 1,000 RP per month [Page].
+  - **Earns points on fuel** [MITC].
+- **Lounge:** Domestic 1 per quarter, primary cardholder only, with ₹75k spend the previous quarter [Page]. No golf stated.
+- **Insurance:** ₹2 lakh personal accident, up to ₹20 lakh air accident [Page].
+- **Fuel:** 1% surcharge waiver at all fuel stations [Page].
+- **Forex:** 3.5% [MITC, Page].
+- **Eligibility:** Indian defence and paramilitary personnel, over 21 [Page]. ⚠️ Network not stated.
+
+#### ICICI Bank Alumni Credit Card
+- Listed on the credit cards landing page; offered to graduates of participating colleges (the page has a "Select College" search but no list) [Page].
+- **Fees:** Zero joining and zero annual fee [Page]. ⚠️ Not found as a separately named row in the MITC fee table checked for this guide; the page itself points to the general MITC.
+- **Rewards:** Earns ICICI Bank Reward Points. ⚠️ Earn rate not stated on the page.
+- **Benefits:** BookMyShow and INOX discounts twice a month; domestic airport lounge access (⚠️ visit count and spend condition not stated); 1% fuel surcharge waiver at HPCL pumps [Page].
+- **Eligibility:** Salaried ₹20,000/month or self-employed ₹2,40,000/year; graduation certificate or alumni card needed. ⚠️ Age stated as "over 21" in one place and 23 to 65 in the FAQ [Page].
+- ⚠️ Network and forex markup not stated on the page.
 
 #### Accelero ICICI Bank Credit Card
 - **Fees:** ₹499 joining; ₹499 from year 2. Fee reversed on **₹1,25,000** spend. Add-on ₹199 [MITC].
@@ -426,6 +451,7 @@ All amounts in ₹, excluding GST. "Waiver spend" is the minimum spend in the ca
 | NRI Sapphiro | 6,500 | 3,500 | 6,00,000 | 199 | 3.5% |
 | Diamant World Mastercard | 1,25,000 | 10,000 | 25,00,000 | Nil | 3.5% |
 | PM SVANidhi | Nil | Nil | Nil | Not issued | Blocked |
+| Alumni (from product page, not MITC) | Nil [Page] | Nil [Page] | — | ⚠️ | ⚠️ |
 
 **Mine Credit Card (monthly plans) [MITC]:**
 
@@ -453,7 +479,11 @@ These appear in the Dec 11, 2026 MITC but are not actively marketed on the landi
 - **Unifare** Credit Card: ₹299.
 - **Instant Platinum** Credit Card: free.
 - **Coral / Rubyx against Fixed Deposit** (secured).
-- **NRI Coral / NRI Sapphiro**: for non-resident Indians (see table). ⚠️ Benefit details not checked on a product page.
+- **NRI Coral / NRI Sapphiro / NRI Secured Coral**: for non-resident Indians with an NRE or NRO account (fees for NRI Coral and NRI Sapphiro in the table above). The NRI cards page lists [Page]:
+  - NRI Coral: 1 lounge visit per quarter; BookMyShow 25% off up to ₹100, twice a month; reward points on retail and utilities (⚠️ rate not stated).
+  - NRI Sapphiro: 4 domestic lounge visits per quarter; 4 golf rounds (1 per ₹50,000 spend).
+  - NRI Secured Coral: 1 lounge visit per quarter; BookMyShow 25% off up to ₹100, twice a month; 1% fuel surcharge waiver on ₹400 to ₹4,000. ⚠️ Not named as such in the MITC fee table; it may correspond to the "Coral against FD" row, but this is not confirmed.
+  - The page says "low forex mark-up" without a figure; the MITC table gives 3.5% for NRI Coral and NRI Sapphiro.
 - **Diamant World Mastercard**: ₹1,25,000 joining, ₹10,000 annual, Priority Pass.
 - **MakeMyTrip Signature / Platinum**: Signature closed to new applicants; Platinum has no live page.
 - **Mine Credit Card**: monthly plans; product page currently redirects.
@@ -467,11 +497,12 @@ These appear in the Dec 11, 2026 MITC but are not actively marketed on the landi
 
 1. **Rupee value per reward point** for standard cards (commonly ₹0.25). Only Times Black (₹0.40 statement credit, "up to ₹1") is stated outright.
 2. **Accelero** reward rates and benefits (no live product page).
-3. **Times Black** milestone amounts.
-4. **1838 Reserve** lounge access.
-5. **Adani One** reward point value; card networks for Emirates, Adani, Expressions, HPCL cards.
-6. **Mine** card earn rates; **Parakram** (basic) benefits; **NRI Coral/Sapphiro** benefits.
-7. Conflicts on official pages, where the MITC is silent:
+3. **Times Black** milestone voucher values (spend thresholds ₹2, 5, 10 and 20 lakh are now confirmed from the page; the rupee value of each benefit is not).
+4. **1838 Reserve** lounge access (the page mentions only fast-track security).
+5. **Adani One** reward point value; card networks for Emirates, Adani, Expressions, HPCL and Parakram cards.
+6. **Mine** card earn rates; **NRI Coral** reward rate; NRI Sapphiro reward rates and international lounge; whether **NRI Secured Coral** is the MITC's "Coral against FD" row.
+7. **Alumni Credit Card:** reward earn rate, lounge visit count and spend condition, network, forex markup, and its MITC fee row; age limit conflict on its page (over 21 vs 23 to 65).
+8. Conflicts on official pages, where the MITC is silent:
    - Coral domestic lounges (1 vs 4 per quarter)
    - Coral railway lounges
    - Sapphiro dual-network lounge count
@@ -479,7 +510,8 @@ These appear in the Dec 11, 2026 MITC but are not actively marketed on the landi
    - Amazon Pay partner-merchant rate (2% vs 1%)
    - Adani One Platinum lounge count
    - Emirates Sapphiro miles rate (MITC 1.5 vs FAQ "up to 2"; MITC wins)
-8. Signature Credit Card joining fee (₹25,000 as printed in the MITC).
+   - RuPay credit cards page says 4 domestic lounge visits per quarter and "4 RP international, 2 RP domestic" for all five RuPay cards (Coral, Rubyx, Sapphiro, HPCL Super Saver, MakeMyTrip), which does not match the individual card pages
+9. Signature Credit Card joining fee (₹25,000 as printed in the MITC).
 
 ---
 
