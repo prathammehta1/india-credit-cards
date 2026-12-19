@@ -1,7 +1,7 @@
 # SBI Card Personal Credit Cards: Reference Guide
 
 **Compiled:** 14 December 2026
-**Primary source:** SBI Card *Most Important Terms and Conditions (MITC)*, **"Ver: FY 27, 16"**, "All information in this communication is correct as on 4th December 2026" (English PDF)
+**Primary source:** SBI Card *Most Important Terms and Conditions (MITC)*, **"Ver: FY 27, 16"**, re-issued 15 December 2026 under the same version label (the earlier copy says "All information in this communication is correct as on 4th December 2026"). The figures in this guide were read from that 4 December copy; the difference this week's check found in the re-issue is the card replacement fee, recorded in the change histories below and in the source document history
 **Secondary sources:** SBI Card Key Fact Statement (KFS), card terms and conditions (T&C) booklets linked from the SBI Card Digital Membership Kits page, product pages, the Shop & Smile rewards T&C, the rewards FAQ and customer notices on `sbicard.com`, read 14 Dec 2026 (stored copies dated 2 Nov to 15 Dec 2026)
 
 > The issuer is **SBI Cards and Payment Services Ltd (SBICPSL)**, not State Bank of India itself. It also issues the "banking partnership" cards sold through other banks (Karur Vysya, South Indian Bank, City Union, UCO, Punjab & Sind, Karnataka Bank, Bank of Maharashtra).
@@ -10,7 +10,7 @@
 
 | Document | Link |
 |---|---|
-| MITC (English, Ver FY 27, 16, correct as on 4 Dec 2026) | https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf |
+| MITC (English, Ver FY 27, 16; re-issued 15 Dec 2026, originally correct as on 4 Dec 2026) | https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf |
 | MITC landing page | https://www.sbicard.com/en/most-important-terms-and-conditions.page |
 | Key Fact Statement (footer code SI02112026) | https://www.sbicard.com/sbi-card-en/assets/docs/pdf/kfs/key-fact-statement.pdf |
 | Digital Membership Kits (list of 65 current cards with T&C links) | https://sbicard.com/ekits |
@@ -52,9 +52,17 @@
 | Banking partnership T&C (KVB PRIME, UCO ELITE, SIB SimplySAVE, SIB Platinum, KVB Gold & More) | https://www.sbicard.com/sbi-card-en/assets/docs/pdf/banking-ekit/banking-tnc-face/KVB%20PRIME%20T&C%20Booklet.pdf ; https://www.sbicard.com/sbi-card-en/assets/docs/pdf/banking-tnc/uco-elite-tnc.pdf ; https://www.sbicard.com/sbi-card-en/assets/docs/pdf/sib-simplysave-tnc-mitc-booklet.pdf ; https://www.sbicard.com/sbi-card-en/assets/docs/pdf/banking-ekit/South-Indian-Platinum-tnc-final.pdf ; https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/kvb-gold-tnc.pdf |
 | Other partner T&C booklets listed on the kits page (not read in full) | CUB PRIME, Karnataka PRIME, PSB PRIME, SIB PRIME, UCO PRIME booklets under `.../banking-ekit/banking-tnc-face/` |
 
+### Source document history
+
+| Version | Dated | Pages | What changed | Status |
+|---|---|---|---|---|
+| Ver FY 27, 16 (re-issued) | 15 Dec 2026 | — | Card replacement fee becomes ₹100 flat; AURUM stays ₹1,500. The version label was not bumped | ⚠️ The same PDF still prints "₹100/- - ₹250/-" in its body on p.30, so the document contradicts itself |
+| Ver FY 27, 16 | 4 Dec 2026 ("correct as on") | — | Baseline for this guide | ✅ Read 14 Dec 2026 |
+| Key Fact Statement | Footer code SI02112026; no date printed | — | Cross-check of the fee table | ✅ Read 14 Dec 2026 |
+
 ### How to read this guide
 
-- **[MITC]** means the figure comes from the MITC correct as on 4 Dec 2026. This wins over everything else.
+- **[MITC]** means the figure comes from the MITC correct as on 4 Dec 2026, re-issued 15 Dec 2026. This wins over everything else; where the re-issue changed something, the change histories below record both versions.
 - **[KFS]** means the Key Fact Statement (footer SI02112026), used to cross-check the MITC fee table.
 - **[T&C]** means the card's own terms and conditions booklet. Many booklets are undated and some are old; where a T&C figure conflicts with the MITC, the MITC is used and the conflict is marked ⚠️.
 - **[Page]** means an SBI Card product page, brochure or the "Our Credit Cards" page.
@@ -136,7 +144,7 @@
 | Payment dishonour | 2% of payment amount, min ₹500 |
 | Cash payment at SBI branches | ₹250 (no fee for KVB SBI cardholders at KVB branches) |
 | Cheque payment fee | ₹200 per cheque payment (from 15 Sep 2025 [Notice]); not on Unnati, Vyapaar Unnati, Krishak Unnati |
-| Card replacement | ₹100 to ₹250; **₹1,500 for AURUM** |
+| Card replacement | **₹100 flat from 15 Dec 2026** (was ₹100 to ₹250); **₹1,500 for AURUM** (unchanged). ⚠️ The re-issued MITC still prints "₹100/- - ₹250/-" in its body on p.30 |
 | Reward redemption fee | **₹99** per daily redemption batch (physical products, statement credit, physically sent vouchers); not on AURUM; waived if the card is voluntarily closed on the fee posting date [MITC] [T&C] |
 | Add-on card | Nil |
 | Lounge usage via international programmes (Priority Pass) | Up to **USD 27** per visit + taxes for visits in India, and abroad after complimentary visits; same for guests |
@@ -202,6 +210,19 @@
 
 ---
 
+### 2.11 Change history (common terms)
+
+Dated changes to charges and rules that apply to SBI Card's cards generally. Card-specific changes are in each card's own **Change history** table. Newest first; the superseded condition stays in the Before column.
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 15 Dec 2026 | Card replacement | ₹100 flat; AURUM ₹1,500 (unchanged) | ₹100 to ₹250; AURUM ₹1,500 | MITC re-issued 15 Dec 2026 | ⚠️ p.30 of the same PDF still prints ₹100 to ₹250. ₹100 is the newer statement but is unconfirmed |
+| 1 May 2026 | Late payment | ₹100 and ₹500 slabs introduced | Earlier slab structure | Customer notice | ⚠️ Before not recorded in this guide |
+| 1 Apr 2026 | Rewards | Statement-credit redemption capped at 60,000 points per card per month, in multiples of 4,000 (except Air India SBI Signature and both PhonePe cards) | No monthly cap on statement-credit redemption | Customer notice; Shop & Smile T&C | ✅ |
+| 10 Jan 2026 | Lounge | Domestic lounges split into Set A (16 lounges, 9 cities) and Set B (30 lounges, 20 cities) | Earlier participating-lounge list | Lounge revision PDFs | ✅ |
+| 15 Sep 2025 | Other charges | ₹200 per cheque payment | Not recorded | Customer notice | ⚠️ Before not recorded in this guide |
+| 15 Jul 2025 | Interest and payments | MAD = 100% of GST + 100% of EMI + 100% of fees/charges + 100% of finance charges + over-limit + 2% of the remaining balance (minimum ₹200) + any unpaid earlier MAD | Earlier MAD formula | Customer notice | ⚠️ Before not recorded in this guide |
+
 ## 3. Card-by-card details
 
 ### 3.1 Super premium and premium
@@ -217,6 +238,8 @@
 - **Other:** 16 golf rounds and 12 lessons per calendar year [Page]; BookMyShow 4 tickets worth ₹1,000 per month (max ₹250 per ticket) [Page]; 1-year Club Marriott, WSJ and Mint digital, Inflection Point Ventures memberships [Page]; concierge [Page]; fuel waiver 1% on ₹500 to ₹4,000, max ₹500 per cycle (the same page also says ₹250 ⚠️) [Page]; fraud liability cover ₹1 lakh [Page].
 - **Network:** Visa Infinite / Mastercard [Page].
 
+**Change history:** no change recorded. The 15 Dec 2026 re-issue kept AURUM's ₹1,500 card replacement fee unchanged; the ₹100 flat fee applies to the other cards.
+
 #### SBI Card ELITE (and SBI Card ELITE Advantage)
 - **Fees:** ₹4,999 joining, ₹4,999 renewal; waived on **₹10 lakh** [MITC] [KFS]. ELITE Advantage has the same fees [MITC].
 - **Welcome:** e-gift voucher worth ₹5,000 on paying the annual fee (Yatra, Hush Puppies/Bata, Marks & Spencer, Westside, Shoppers Stop) [Page] [T&C].
@@ -228,6 +251,12 @@
 - **Forex:** 1.99% [MITC].
 - **Other:** air accident cover ₹1 crore withdrawn from 15 Jul 2025 [Notice]; concierge [Page brochure].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 15 Jul 2025 | Insurance | Free ₹1 crore air accident cover withdrawn | ₹1 crore air accident cover | Customer notice | ✅ |
+
 #### SBI Card MILES ELITE
 - **Fees:** ₹4,999 / ₹4,999; waived on **₹15 lakh** [MITC] [KFS].
 - **Welcome:** 5,000 travel credits on annual fee payment and ₹1 lakh spend [Page].
@@ -237,6 +266,12 @@
 - **Lounge:** complimentary Priority Pass; 6 international visits; one extra lounge voucher per ₹1 lakh spend, up to 15 per membership year [T&C]. ⚠️ Domestic count not confirmed.
 - **Forex:** 1.99% [MITC].
 - **Fuel:** 1% on ₹500 to ₹3,000, max ₹250 per statement [T&C] ⚠️ (stated in the MILES family booklet; tier not explicit).
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 15 Jul 2025 | Insurance | Free ₹1 crore air accident cover withdrawn | ₹1 crore air accident cover | Customer notice | ✅ |
 
 #### KrisFlyer SBI Card Apex
 - **Fees:** ₹9,999 / ₹9,999; no spend waiver listed [MITC] [KFS].
@@ -255,6 +290,12 @@
 - **Forex:** 3.5% [MITC].
 - **Other:** Club ITC Silver Tier 1 year; ITC Hotels 25% off second night and 20% off ITC app food orders (cards sourced from 1 Sep 2025) [T&C]; air accident cover withdrawn 15 Jul 2025 [Notice].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 15 Jul 2025 | Insurance | Free ₹50 lakh air accident cover withdrawn | ₹50 lakh air accident cover | Customer notice | ✅ |
+
 #### SBI Card PRIME Pro
 - On the kits page and the 10 Jan 2026 lounge list, but **not in the MITC fee table** ⚠️ [Page]. Its T&C booklet mirrors PRIME (₹3,000 welcome voucher, same earn rates and caps) [T&C]. ⚠️ Fee not confirmed.
 
@@ -264,12 +305,24 @@
 - **Lounge:** domestic lounge access [Page]; on the 10 Jan 2026 Set A lists [Page]. ⚠️ Counts not confirmed.
 - ⚠️ Reward rates, caps and memberships could not be read from the T&C booklet (truncated). Forex 3.5% [MITC]. Air accident cover withdrawn 15 Jul 2025 [Notice].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 15 Jul 2025 | Insurance | Free ₹50 lakh air accident cover withdrawn | ₹50 lakh air accident cover | Customer notice | ✅ |
+
 #### SBI Card MILES PRIME
 - **Fees:** ₹2,999 / ₹2,999; waived on **₹10 lakh** [MITC] [KFS].
 - **Welcome:** 3,000 travel credits on annual fee payment and ₹60,000 spend [Page].
 - **Rewards:** 4 travel credits per ₹200 on travel, 2 per ₹200 other [T&C]. Value, validity, exclusions and partners as MILES ELITE.
 - **Lounge:** Priority Pass; 4 international visits; extra voucher per ₹1 lakh spend, up to 12 per year [T&C]; on the Set B domestic list [Page].
 - **Forex:** **2.5%** [MITC].
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 15 Jul 2025 | Insurance | Free ₹1 crore air accident cover withdrawn | ₹1 crore air accident cover | Customer notice | ✅ |
 
 #### SBI Card MILES
 - **Fees:** ₹1,499 / ₹1,499; waived on **₹6 lakh** [MITC] [KFS].
@@ -296,12 +349,24 @@
 - **Fuel:** 1% on ₹500 to ₹3,000, max ₹100 per cycle [T&C].
 - **Lounge:** ⚠️ none found. **Forex:** 3.5% [MITC].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Apr 2026 | Exclusions | Digital gaming (7993, 7994, 5816), tolls (4784) and government (9222, 9311, 9402) earn no cashback | These categories earned cashback | T&C; customer notice PDF | ✅ |
+
 #### SimplyCLICK SBI Card
 - **Fees:** ₹499 / ₹499; waived on **₹1 lakh** [MITC].
 - **Welcome:** Amazon Pay gift card ₹500 after paying the fee [T&C] [Page].
 - **Rewards:** **10X** at exclusive partners (Apollo 24X7, BookMyShow, Cleartrip, Dominos, IGP, Myntra, Netmeds, Yatra) [Notice]; Swiggy cut from 10X to **5X** from 1 Apr 2025 [Notice]; **5X** on other online spends, capped at **10,000 RP per calendar month**; then 1 RP per ₹100 [T&C]. ⚠️ Base rate on offline spends not stated in the T&C read.
 - **Milestones:** ₹2,000 Cleartrip or Yatra e-voucher on ₹1 lakh annual online spend [T&C] ⚠️ (only one milestone visible in the booklet).
 - **Fuel:** max ₹100 per month on ₹500 to ₹3,000 [T&C]. **Forex:** 3.5% [MITC].
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Apr 2025 | Rewards | Swiggy earns 5X | Swiggy earned 10X | Customer notice | ✅ |
 
 #### SimplyCLICK Advantage SBI Card
 - **Fees:** ₹499 / ₹499; waived on ₹1 lakh [MITC] †.
@@ -388,10 +453,22 @@
 - **Rewards:** 2 RP per ₹100; **5 RP per ₹100** on Air India tickets (cut from 15 on 31 Mar 2025) [Notice] [T&C]. Points redeem as Air India miles (minimum 5,000 to 10,000 points) [T&C].
 - **Lounge:** on the Set A domestic list [Page] ⚠️ counts not stated.
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 31 Mar 2025 | Rewards | 5 RP per ₹100 on Air India tickets | 15 RP per ₹100 on Air India tickets | Customer notice; T&C | ✅ |
+
 #### Air India SBI Signature Card
 - **Fees:** ₹4,999 / ₹4,999 [MITC] †.
 - **Rewards:** 4 RP per ₹100; **10 RP per ₹100** on Air India tickets (cut from 30 on 31 Mar 2025) [Notice] [T&C]. Exempt from the 60,000-point monthly statement-credit cap [Notice].
 - Not on the current kits page ⚠️ (may be closed to new applicants).
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 31 Mar 2025 | Rewards | 10 RP per ₹100 on Air India tickets | 30 RP per ₹100 on Air India tickets | Customer notice; T&C | ✅ |
 
 #### IRCTC SBI Card (Visa/RuPay) and IRCTC SBI Platinum Card
 - **Fees:** ₹500 / ₹500 for both [MITC] †; IRCTC loyalty membership ₹500 with ₹500 renewal (renewal credits 500 RP) [T&C].
@@ -404,11 +481,23 @@
 - **Rewards:** up to 10% value back on AC classes; 10 travel points per ₹125 on IRCTC rail; 5 per ₹125 on air.irctc.co.in and e-catering (cap 750 per cycle); 3 per ₹125 on dining and standing-instruction utilities; 1 per ₹125 otherwise [T&C]. 1 RP = ₹1 [T&C].
 - Air and rail accident covers withdrawn 26 Jul 2025 [Notice].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 26 Jul 2025 | Insurance | Air (₹50 lakh) and rail (₹10 lakh) accident covers withdrawn | ₹50 lakh air and ₹10 lakh rail covers | Customer notice | ✅ |
+
 #### BPCL SBI Card
 - **Fees:** ₹499 / ₹499; waiver threshold raised from ₹50,000 to **₹1 lakh** from 1 May 2026 [Notice] [MITC].
 - **Rewards:** 13 RP per ₹100 at BPCL fuel (cap 1,300 RP per cycle); 5 RP per ₹100 on groceries, departmental stores, movies, dining (cap 5,000 per month); 1 RP per ₹100 otherwise; points on spends up to ₹10,000 per month [T&C].
 - **Fuel waiver:** 1% at BPCL on transactions up to ₹4,000, max ₹100 per month; not on UPI [T&C].
 - **Point value:** 1 RP = ₹0.25; 4 RP = ₹1 of fuel at BPCL [T&C]. ⚠️ The BPCL booklet's 12-month carry-over rule differs from the 24-month MITC rule; the MITC is used.
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 May 2026 | Waivers | Renewal fee waived on ₹1 lakh annual spend | Waived on ₹50,000 annual spend | Customer notice; MITC | ✅ |
 
 #### BPCL SBI Card OCTANE
 - **Fees:** ₹1,499 / ₹1,499; waived on **₹2 lakh** [MITC].
@@ -458,12 +547,24 @@
 - **Rewards:** from 1 Oct 2025, **10 RP per ₹100** (base) and **20 RP per ₹100** (PRIME) on Ajio and JioMart [Notice]. ⚠️ Other rates not confirmed (T&C links failed to load).
 - Reliance PRIME is on the Set B domestic lounge list [Page].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Oct 2025 | Rewards | 10 RP per ₹100 (base) and 20 RP per ₹100 (PRIME) on Ajio and JioMart | Rate not recorded | Customer notice | ⚠️ Before not recorded in this guide |
+
 #### Landmark Rewards SBI Card (Lifestyle Home Centre / Max / Spar), SELECT and PRIME
 - **Fees:** base ₹499 / ₹499; SELECT ₹1,499 / ₹1,499; PRIME ₹2,999 / ₹2,999 [MITC] [T&C].
 - **Rewards:** base 5 RP per ₹100 at Max, Lifestyle, Home Centre, Spar and on dining/movies, 1 RP otherwise; SELECT 10 RP per ₹100 on the same, 2 RP otherwise [T&C]; PRIME 25 RP per ₹100 at Landmark stores [Page].
 - **Value:** 4 RP = ₹1 (statement credit 1 RP = ₹0.25); 1 Landmark Reward = 2.4 RP = ₹0.60 [T&C]. Redemption fee ₹99 + GST for redemptions below 1,000 points [T&C].
 - **Exclusions:** digital gaming and government from 1 Sep 2025 [Notice].
 - SELECT is on Set A and PRIME on Set B domestic lounge lists [Page].
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Sep 2025 | Exclusions | Digital gaming and government earn no points | These categories earned points | Customer notice | ✅ |
 
 #### Flipkart SBI Card
 - **Fees:** ₹500 / ₹500; waived on **₹3.5 lakh** [MITC] †.
@@ -479,6 +580,12 @@
 - **Milestone:** ₹3,000 Yatra voucher at ₹3 lakh [T&C]. No redemption fee [T&C].
 - **Fuel:** 1% on ₹500 to ₹3,000, max ₹100 per statement [T&C].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Jul 2026 | Rewards | No points on UPI outside PhonePe | Points earned on UPI outside PhonePe | T&C; customer notice | ✅ |
+
 #### PhonePe SBI Card SELECT BLACK
 - **Fees:** ₹1,499 / ₹1,499; waived on **₹3 lakh** [MITC] [Page]. (The T&C extract mentioned ₹499 ⚠️; MITC and page say ₹1,499.)
 - **Welcome:** ₹1,500 PhonePe gift voucher [T&C].
@@ -487,10 +594,22 @@
 - **Lounge:** Priority Pass membership [T&C]; on the Set A domestic list [Page] ⚠️ counts not readable.
 - **Fuel:** 1% on ₹500 to ₹4,000, max ₹250 per statement [T&C].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Jul 2026 | Rewards | No points on UPI outside PhonePe | Points earned on UPI outside PhonePe | T&C; customer notice | ✅ |
+
 #### Paytm SBI Card and Paytm SBI Card SELECT
 - **Fees:** Paytm ₹499 / ₹499 †; SELECT ₹1,499 / ₹1,499, waived on ₹2 lakh † [MITC].
 - **SELECT rewards:** 5% on travel via Paytm app, 2% other Paytm app purchases, 1% other spends and UPI; welcome ₹750 in points and Super Saver membership; milestones ₹2,000 voucher at ₹4 lakh, ₹4,000 at ₹6 lakh; 4 domestic Visa lounge visits per year (1 per quarter); education spends excluded from 9 Mar 2026 [T&C].
 - ⚠️ Base Paytm SBI Card rates not read.
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 9 Mar 2026 | Exclusions | Education spends earn nothing (SELECT) | Education spends earned points | T&C | ✅ |
 
 #### Google Pay Flex SBI Card
 - **Fees:** ₹499 / ₹499; waived on ₹1 lakh [MITC] †.
@@ -514,12 +633,24 @@ Terms within each group are the same unless stated; each partner's own T&C bookl
 - **Lounge:** Priority Pass; 4 domestic visits per year, max 2 per quarter (booklet also says complimentary visits do not apply in India ⚠️) [T&C]; all are on the 10 Jan 2026 Set B list [Page].
 - **Other:** Club ITC Silver 1 year [T&C]. Forex 3.5% [MITC]. Air accident cover withdrawn 11 Aug 2025 [Notice].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 11 Aug 2025 | Insurance | Free air accident cover withdrawn on partner-bank PRIME cards | Cover in force | Customer notice | ✅ |
+
 #### ELITE group: Bank of Maharashtra, KVB, PSB, UCO Bank SBI Card ELITE
 - **Fees:** ₹4,999 / ₹4,999; waived on **₹10 lakh** [MITC].
 - **Welcome:** vouchers up to ₹5,000 [T&C UCO].
 - **Rewards:** 2 RP per ₹100; 10 RP per ₹100 on departmental, grocery, dining, capped at **10,000 RP per month** [T&C UCO].
 - **Lounge:** Priority Pass, **6 international visits per year (max 2 per quarter)**, no complimentary domestic visits under PP [T&C UCO].
 - **Forex:** ⚠️ 1.99% only if covered by the MITC's "Elite" entry.
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 11 Aug 2025 | Insurance | Free air accident cover withdrawn on partner-bank ELITE cards | Cover in force | Customer notice | ✅ |
 
 #### SimplySAVE group: Bank of Maharashtra, City Union Bank, Karnataka Bank, KVB, PSB, South Indian Bank, UCO Bank SimplySAVE SBI Card
 - **Fees:** ₹499 / ₹499; waived on **₹1 lakh** [MITC].
@@ -532,6 +663,12 @@ Terms within each group are the same unless stated; each partner's own T&C bookl
 - **Welcome:** vouchers up to ₹3,000 [T&C].
 - **Rewards:** 2 RP per ₹100; 10 RP per ₹100 on dining, departmental stores, grocery, international (cap 7,500 per month) [T&C].
 - **Lounge:** both on the Set B domestic list [Page]. Club ITC Silver 1 year [T&C].
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 11 Aug 2025 | Insurance | Free air accident cover withdrawn on partner-bank Platinum cards | Cover in force | Customer notice | ✅ |
 
 #### KVB SBI Signature Card
 - **Fees:** ₹4,999 / ₹4,999; no spend waiver listed [MITC] †. Air accident cover withdrawn 11 Aug 2025 [Notice]. ⚠️ Benefits not read.

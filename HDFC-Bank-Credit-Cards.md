@@ -1,7 +1,7 @@
 # HDFC Bank Personal Credit Cards: Reference Guide
 
 **Compiled:** 14 December 2026
-**Primary source:** HDFC Bank *Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards*, **Version 4.22, "Updated on 11th December'26"** (English, 50 pages)
+**Primary source:** HDFC Bank *Part I Key Fact Statement cum Most Important Terms & Conditions for Credit Cards*, **Version 4.24, "Updated on 16th December'26"** (English). The figures in this guide were read from Version 4.22 of 11 Dec 2026, which Version 4.24 leaves unchanged: every rupee amount is identical in both versions (see the source document history)
 **Secondary sources:** HDFC Bank product pages, microsite pages, card T&C PDFs, product-feature-change letters and SmartBuy pages on `hdfc.bank.in`, `v.hdfcbank.com`, `v.hdfc.bank.in`, `hdfcbank.com` and `offers.smartbuy.hdfcbank.com`, read 14 Dec 2026
 
 > HDFC Bank has moved its website from `hdfcbank.com` to **`hdfc.bank.in`**. Old `hdfcbank.com` card links now redirect (HTTP 302) to `www.hdfc.bank.in`. Many `www.hdfc.bank.in` product pages load their figures by script, so several numbers in this guide come from HDFC's own microsite pages (`v.hdfcbank.com` / `v.hdfc.bank.in`), which carry no date. Those are marked **[Page, microsite]**.
@@ -10,7 +10,7 @@
 
 | Document | Link |
 |---|---|
-| MITC / KFS, Version 4.22, updated 11 Dec 2026 (English, 50 pp.) | https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf |
+| MITC / KFS, Version 4.24, updated 16 Dec 2026 (English) — figures in this guide read from 4.22 of 11 Dec 2026, whose amounts are identical | https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf |
 | Older MITC, Version 2.3, updated 15 Oct 2024 (superseded; checked only) | https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/mitc-1-64.pdf |
 | Fee Waiver Conditions page (listed in the original guide; figures did not load on 14 Dec 2026) | https://www.hdfcbank.com/personal/pay/cards/credit-cards/credit-card-fee-waiver-condition (now https://www.hdfc.bank.in/credit-cards/services/fee-waiver-condition) |
 | Credit cards landing page | https://www.hdfc.bank.in/credit-cards |
@@ -44,9 +44,18 @@
 | UPI RuPay microsite page (undated) | https://v.hdfcbank.com/htdocs/amp/personal/pay/cards/credit-cards/hdfc-bank-upi-rupay-credit-card.html |
 | "Other credit cards" microsite list (older and legacy cards, undated) | https://v.hdfc.bank.in/htdocs/amp/personal/pay/cards/other-credit-cards.html |
 
+### Source document history
+
+| Version | Dated | Pages | What changed | Status |
+|---|---|---|---|---|
+| Version 4.24 | 16 Dec 2026 | — | No rupee figure changed: every one of the 88 distinct amounts in the document is identical to Version 4.22, and the fee, waiver and lounge sections read the same. The additions are explanatory (definitions, worked examples of minimum amount due and loan-on-card), which pushed the table of contents on by a page | ✅ Compared with 4.22 on 19 Dec 2026 |
+| Version 4.23 | Dec 2026 | — | Intermediate revision: one page of the 4.24 PDF still carries a 4.23 footer | ⚠️ Known only from the footer; its contents were not separately held |
+| Version 4.22 | 11 Dec 2026 | 50 | Baseline for this guide | ✅ Read 14 Dec 2026 |
+| Version 2.3 | 15 Oct 2024 | — | Superseded long before this guide; checked only for older figures | ✅ Checked 14 Dec 2026 |
+
 ### How to read this guide
 
-- **[MITC]** means the figure comes from the Version 4.22 MITC/KFS dated 11 Dec 2026. This wins over everything else.
+- **[MITC]** means the figure comes from the MITC/KFS dated 11 Dec 2026 (Version 4.22). Version 4.24 of 16 Dec 2026 changed no rupee figure; see the source document history.
 - **[Page]** means a current product page on `hdfc.bank.in`. **[Page, microsite]** means an HDFC microsite page on `v.hdfcbank.com` or `v.hdfc.bank.in`, which shows no date and may lag recent changes.
 - **[T&C]** means a card-specific terms PDF, feature-change letter or SmartBuy page on HDFC's own domains. Its date is given in the source table.
 - **⚠️ Unconfirmed** means no official HDFC source read on 14 Dec 2026 stated it clearly, or two official sources disagree. Check with HDFC Bank before relying on it.
@@ -272,6 +281,20 @@ Multipliers for credit cards by card group (the page header lists four credit-ca
 
 ---
 
+### 2.12 Change history (common terms)
+
+Dated changes to charges and rules that apply to HDFC cards generally. Card-specific changes are in each card's own **Change history** table. Newest first; the superseded condition stays in the Before column.
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 15 May 2026 | Forex | DCC 1.75% on rupee transactions made abroad or with overseas-registered merchants in India | 1% DCC (the microsite still shows 1%) | MITC; product-feature-change letters | ✅ |
+| 1 Nov 2025 | Rewards | Statement-credit value ₹0.20 (MoneyBack+), ₹0.15 (MoneyBack, Regalia, Regalia Gold, Regalia Activ), ₹0.10 (Regalia First) | ₹0.25 for MoneyBack+ (April 2025 T&C); earlier values for the other cards not recorded | MITC | ⚠️ Partly unrecorded |
+| 1 Jul 2025 | Fees and rewards | Wallet loads above ₹10,000 a month and online skill-based gaming above ₹10,000 a month cost 1% and earn no points | No fee; points earned | MITC | ⚠️ Before taken from the fee's own start date |
+| June 2025 | Interest | Minimum amount due = GST + EMI + 100% of fees and charges + 5% of (finance charge + retail spends + cash advance) + any over-limit amount | Earlier formula: 5% rounded up to the next ₹10, minimum ₹200 | MITC | ⚠️ The MITC still prints both formulas |
+| 1 Sep 2024 | Rewards | Education through third-party apps earns no points; points already earned are reversed | Points earned | MITC | ✅ |
+| 1 Aug 2024 | Fees | Late payment slabs ₹100 to ₹1,300; 3.5% foreign-currency charge for cards the MITC does not name; ₹50 fee per cashback redemption | Earlier late-fee slabs and forex rates not printed in the MITC | MITC | ⚠️ Before not recorded in this guide |
+| 1 Jan 2023 | Rewards | Rent and government transactions earn no points | Points earned | MITC | ✅ |
+
 ## 3. Card-by-card details
 
 ### 3.1 Super-premium
@@ -292,6 +315,12 @@ Multipliers for credit cards by card group (the page header lists four credit-ca
 - **Fuel:** 1% waiver, ₹400 to ₹1,00,000 per transaction [Page]; ₹1,000 per cycle [MITC].
 - **Other:** ITC hotels stay 3 nights pay 2, 1+1 buffet at ITC [Page]. Insurance: air accident ₹3 crore, overseas hospitalisation up to ₹50 lakh, credit shield up to ₹9 lakh [Page]. Concierge 24x7 [Page].
 - **Network:** ⚠️ Not stated on the page.
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Apr 2026 | Eligibility | Keep the card with ₹18 lakh annual card spend or ₹50 lakh relationship value | No such requirement recorded | MITC | ⚠️ Before not recorded in this guide |
 
 #### Diners Club Black Metal Edition
 - **Fees:** ₹10,000 joining/renewal [Page, microsite]. Renewal waived on **₹8 lakh** spend in 12 months [MITC, Page, microsite].
@@ -328,6 +357,15 @@ Multipliers for credit cards by card group (the page header lists four credit-ca
 - **Insurance:** Air accident ₹1 crore; overseas hospitalisation up to ₹15 lakh; credit liability up to ₹9 lakh [Page, microsite].
 - **Memberships:** The microsite lists Club Vistara Silver and MMT Black Elite ⚠️ (Vistara has since merged into Air India; check the current offer).
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Jul 2026 | Lounge | 3 domestic visits per calendar quarter, only with ₹60,000 spend in the previous quarter | 12 domestic visits per year, no spend condition | T&C | ✅ |
+| 15 May 2026 | Rewards | 5 RP per ₹200 | 4 RP per ₹150 | T&C | ✅ |
+| 15 May 2026 | Other benefits | Boarding Edge added: 2 travel benefits per quarter (spa, Uber airport transfer, hotel dining, room upgrade) | No such benefit | T&C | ✅ |
+| 1 Nov 2025 | Rewards | Statement credit ₹0.15 per point | ₹0.20 per point (the microsite still shows ₹0.20) | MITC | ✅ |
+
 #### Diners Club Privilege
 - **Fees:** ⚠️ Sources disagree. MITC fee table: ₹1,000 with ₹3 lakh waiver (alignment unclear). Diners microsite: **₹2,500**, waived on **₹3 lakh** spend in the anniversary year [Page, microsite].
 - **Eligibility:** Salaried net income above ₹70,000/month; self-employed ITR above ₹8.4 lakh [Page, microsite].
@@ -343,6 +381,13 @@ Multipliers for credit cards by card group (the page header lists four credit-ca
 - **Forex:** 2% [Page, microsite] ⚠️. DCC 1.75% from 15 May 2026 [T&C].
 - **Insurance:** Air accident ₹1 crore; overseas hospitalisation ₹25 lakh; credit liability ₹9 lakh [Page, microsite].
 - **Network:** Diners Club.
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Jul 2026 | Lounge | 2 domestic and 1 international visit per calendar quarter, with ₹60,000 spend in the previous quarter | 2 visits per quarter worldwide on ₹15,000 spend | T&C; MITC | ✅ |
+| 15 May 2026 | Rewards | 4 RP per ₹200 | 4 RP per ₹150 | T&C | ✅ |
 
 #### Marriott Bonvoy HDFC Bank Credit Card
 - **Fees:** ₹3,000 joining and annual. **No fee waiver** [MITC "NA", Page, microsite].
@@ -383,6 +428,12 @@ Multipliers for credit cards by card group (the page header lists four credit-ca
 - **Fuel:** 1% waiver, ₹400 to ₹5,000, max ₹250 per cycle [T&C, MITC].
 - **Forex:** ⚠️ Not stated. **Eligibility:** Age 21 to 40; salaried above ₹35,000/month; self-employed ITR above ₹6 lakh [Page].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Sep 2024 | Exclusions | Wallet loads, EasyEMI and education through third-party apps earn nothing | These categories earned CashPoints | Page; T&C notice | ✅ |
+
 #### MoneyBack+
 - **Fees:** ⚠️ ₹500 (original guide; not re-confirmed). Waived on **₹50,000** spend [MITC].
 - **CashPoints:** **10X (20 CP per ₹150)** at Amazon, BigBasket, Flipkart, Reliance Smart SuperStore and Swiggy, capped at **2,500 CP per month**; **2 CP per ₹150** elsewhere [T&C]. Easy EMI earns nothing [T&C notice].
@@ -392,6 +443,12 @@ Multipliers for credit cards by card group (the page header lists four credit-ca
 - **Welcome/renewal:** 500 CP each [T&C].
 - **Milestone:** Voucher on ₹50,000 net spend in a calendar quarter [T&C]. ⚠️ Voucher value not confirmed.
 - **Fuel:** 1% waiver, ₹400 to ₹5,000, max ₹250 per cycle [T&C].
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Nov 2025 | Rewards | Statement credit ₹0.20 per CashPoint | ₹0.25 per CashPoint (April 2025 T&C) | MITC | ✅ |
 
 #### Freedom
 - **Fees:** ₹500 first year; ₹500 renewal. Renewal waived on **₹50,000** spend in 12 months [T&C, Aug 2024]. ⚠️ The MITC fee-table row that lists Freedom did not extract clearly.
@@ -408,6 +465,12 @@ Multipliers for credit cards by card group (the page header lists four credit-ca
   - Credited **against the card balance** for statements after 21 Jun 2024 [MITC].
 - **Welcome:** 3 months of Swiggy One on activation [Page, microsite, landing page].
 - **Exclusions:** No cashback on fuel [MITC]; also rent, wallets, EMI and similar per the original guide.
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 21 Jun 2024 | Rewards | Cashback credited against the card statement | Cashback held as Swiggy Money (balances expire one year after earning) | MITC | ✅ |
 
 #### Swiggy Ornge HDFC Bank Credit Card
 - **Fees:** ₹500 annual, charged within 120 days; ₹500 renewal. Renewal waived on **₹1.5 lakh** spend [T&C, MITC].
@@ -526,16 +589,35 @@ Multipliers for credit cards by card group (the page header lists four credit-ca
 - **Rewards:** 2 RP per ₹200 [landing page]; older microsite: 2 RP per ₹150, 2X online [Page, microsite].
 - **Value:** Statement credit **₹0.15** per point from 1 Nov 2025 [MITC].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Nov 2025 | Rewards | Statement credit ₹0.15 per point | Not recorded | MITC | ⚠️ Before not recorded in this guide |
+
 #### Regalia (legacy) and Regalia Activ
 - **Fees:** ₹2,500. Waived on **₹3 lakh** spend [MITC].
 - **Rewards:** 4 RP per ₹150; 15,000 bonus points on ₹8 lakh in an anniversary year (Regalia) [Page, microsite]. Statement value ₹0.15 from 1 Nov 2025 [MITC].
 - **Lounge:** Regalia: domestic vouchers after a spend condition; Priority Pass after 4 transactions [MITC]. Older microsite: 12 domestic, 6 international [Page, microsite] ⚠️. Regalia Activ: domestic by card swipe; Priority Pass [MITC].
 - **Fair-usage:** 50,000 per cycle [MITC].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Nov 2025 | Rewards | Statement credit ₹0.15 per point | Not recorded | MITC | ⚠️ Before not recorded in this guide |
+
 #### Regalia First
 - **Fees:** ₹1,000. Waived on **₹1 lakh** [MITC].
 - **Rewards:** **3 RP per ₹150** from 1 Sep 2024 [T&C notice]. Statement value ₹0.10 from 1 Nov 2025 [MITC].
 - **Forex:** 3.5% [MITC]. **Fair-usage:** 25,000 per cycle [MITC].
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 1 Nov 2025 | Rewards | Statement credit ₹0.10 per point | Not recorded | MITC | ⚠️ Before not recorded in this guide |
+| 1 Sep 2024 | Rewards | 3 RP per ₹150 | Not recorded | T&C notice | ⚠️ Before not recorded in this guide |
 
 #### Doctor's Regalia
 - **Fees:** ₹2,500. Waived on **₹3 lakh** [MITC].
@@ -574,6 +656,12 @@ Multipliers for credit cards by card group (the page header lists four credit-ca
 - **Times Platinum:** ₹1,000; waived on **₹2.5 lakh** [MITC]. 3 RP per ₹150; 10 per ₹150 on weekday dining [Page, microsite].
 - **Times Titanium:** ₹500; waived on **₹1.5 lakh** [MITC]. 2 RP per ₹150; 5 per ₹150 on weekday dining [Page, microsite]. Forex 3.5% from 10 Feb 2024 [MITC].
 - Fair-usage 25,000 per cycle [MITC]. Fuel waiver ₹250 per cycle (Times Titanium) [MITC].
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 10 Feb 2024 | Forex | Times Titanium foreign-currency charge 3.5% | 2% | MITC | ✅ |
 
 #### Paytm HDFC Bank cards
 - **Paytm HDFC Bank:** ₹500; first-year fee waived on ₹30,000 in 90 days; renewal waived on ₹50,000 [MITC].

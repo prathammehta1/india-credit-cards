@@ -21,9 +21,9 @@ Every guide is built from the issuer's own Most Important Terms and Conditions (
 | Equitas Small Finance Bank | [Equitas-Small-Finance-Bank-Credit-Cards.md](Equitas-Small-Finance-Bank-Credit-Cards.md) | MITC v1.1 (undated) |
 | ESAF Small Finance Bank | [ESAF-Small-Finance-Bank-Credit-Cards.md](ESAF-Small-Finance-Bank-Credit-Cards.md) | MITC v23, May 2025 |
 | Federal Bank | [Federal-Bank-Credit-Cards.md](Federal-Bank-Credit-Cards.md) | MITC as on 1 Sep 2026 |
-| HDFC Bank | [HDFC-Bank-Credit-Cards.md](HDFC-Bank-Credit-Cards.md) | KFS cum MITC v4.22, 11 Dec 2026 |
+| HDFC Bank | [HDFC-Bank-Credit-Cards.md](HDFC-Bank-Credit-Cards.md) | KFS cum MITC v4.24, 16 Dec 2026 (figures read from v4.22, unchanged) |
 | HSBC India | [HSBC-Bank-Credit-Cards.md](HSBC-Bank-Credit-Cards.md) | MITC 10/24 plus Premier and Taj MITCs (newer MITC and KFS unreadable) |
-| ICICI Bank | [ICICI-Bank-Credit-Cards.md](ICICI-Bank-Credit-Cards.md) | MITC last updated 11 Dec 2026 |
+| ICICI Bank | [ICICI-Bank-Credit-Cards.md](ICICI-Bank-Credit-Cards.md) | MITC 15 Dec 2026 (fees unchanged since 11 Dec; insurance section removed) |
 | IDBI Bank | [IDBI-Bank-Credit-Cards.md](IDBI-Bank-Credit-Cards.md) | MITC with charges effective 13 Apr 2023 |
 | IDFC FIRST Bank | [IDFC-First-Credit-Cards.md](IDFC-First-Credit-Cards.md) | MITC (file created 17 Nov 2026) |
 | Indian Bank | [Indian-Bank-Credit-Cards.md](Indian-Bank-Credit-Cards.md) | MITC (undated) |
@@ -34,7 +34,7 @@ Every guide is built from the issuer's own Most Important Terms and Conditions (
 | Kotak Mahindra Bank | [Kotak-Mahindra-Credit-Cards.md](Kotak-Mahindra-Credit-Cards.md) | MITC version 4, 1 Dec 2026 |
 | Punjab National Bank | [Punjab-National-Bank-Credit-Cards.md](Punjab-National-Bank-Credit-Cards.md) | Retail MITC (undated) |
 | RBL Bank | [RBL-Bank-Credit-Cards.md](RBL-Bank-Credit-Cards.md) | MITC V2, 30 Nov 2026 |
-| SBI Card | [SBI-Card-Credit-Cards.md](SBI-Card-Credit-Cards.md) | MITC Ver FY 27,16, as on 4 Dec 2026 |
+| SBI Card | [SBI-Card-Credit-Cards.md](SBI-Card-Credit-Cards.md) | MITC Ver FY 27,16, re-issued 15 Dec 2026 |
 | SBM Bank India | [SBM-Bank-India-Credit-Cards.md](SBM-Bank-India-Credit-Cards.md) | Secured card MITC (fee change effective 15 Jul 2026) |
 | slice Small Finance Bank | [Slice-Small-Finance-Bank-Credit-Cards.md](Slice-Small-Finance-Bank-Credit-Cards.md) | No MITC found; help centre only |
 | South Indian Bank | [South-Indian-Bank-Credit-Cards.md](South-Indian-Bank-Credit-Cards.md) | SIB One MITC effective 23 Sep 2024 |
@@ -44,6 +44,25 @@ Every guide is built from the issuer's own Most Important Terms and Conditions (
 | Union Bank of India | [Union-Bank-of-India-Credit-Cards.md](Union-Bank-of-India-Credit-Cards.md) | MITC v1.4, 25 Sep 2025 |
 | Utkarsh Small Finance Bank | [Utkarsh-Small-Finance-Bank-Credit-Cards.md](Utkarsh-Small-Finance-Bank-Credit-Cards.md) | MITC v2, May 2024 |
 | YES BANK | [Yes-Bank-Credit-Cards.md](Yes-Bank-Credit-Cards.md) | MITC CMITC_V18, 3 Dec 2026 |
+
+## Change history
+
+Each guide records dated changes to terms instead of only a snapshot of current terms. Three layers, all append-only:
+
+- **Source document history** sits under the source links in each guide. It lists every MITC/KFS version the guide has seen, its date and what changed in it.
+- **Common-terms change history** closes section 2 of each guide. It carries dated changes to charges and rules that apply across a bank's cards.
+- **Per-card change history** sits at the end of each card's section. It carries dated changes to that card's own terms, by category: fees, interest, waivers, rewards, lounge, insurance, card replacement, forex, exclusions, other.
+
+Every entry is one row: effective date, category, the condition now, the condition it replaced, the source and a note. When a term changes, a row is added and the superseded condition stays in the Before column, so any card's terms can be read month by month. Nothing is deleted or overwritten.
+
+A card with no change-history table has no recorded change since its guide's baseline (14 Dec 2026 for the guides written that week). That means no change was found and recorded, not that the bank changed nothing.
+
+| Mark | Meaning |
+|---|---|
+| ✅ | The change was read in an official document |
+| ⚠️ | A conflict between two official sources, an unread source, or a "before" value this guide never recorded |
+
+History is populated so far for **SBI Card, HDFC Bank and ICICI Bank**. The other 34 bank guides keep the same layout and get their history filled on the same pattern.
 
 ## Card optimizer prompt
 

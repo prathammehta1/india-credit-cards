@@ -1,7 +1,7 @@
 # ICICI Bank Personal Credit Cards: Reference Guide
 
 **Compiled:** 14 December 2026
-**Primary source:** ICICI Bank *Most Important Terms and Conditions (MITC)*, **"Last updated on Dec 11, 2026"** (English, 55 pages)
+**Primary source:** ICICI Bank *Most Important Terms and Conditions (MITC)*, **"Last updated on Dec 15, 2026"** (English, 54 pages). The figures in this guide were read from the Dec 11, 2026 version (55 pages); Dec 15 changed no rupee amount, but it did remove the insurance section (see the source document history)
 **Secondary sources:** ICICI Bank product pages on `icici.bank.in`, read 14 Dec 2026 (stored copies dated 17 Nov to 14 Dec 2026). Audit additions (Alumni card, Parakram, NRI cards, Times Black milestones) from product pages read 15 Dec 2026.
 
 > ICICI Bank has moved its website from `icicibank.com` to **`icici.bank.in`**. Old `icicibank.com` links redirect there.
@@ -10,7 +10,7 @@
 
 | Document | Link |
 |---|---|
-| MITC (English, Dec 11, 2026) | https://www.icici.bank.in/managed-assets/docs/personal/cards/mitc_cc.pdf (redirects to `.../revamp-page-images/docs/pdf/mitc_cc.pdf`) |
+| MITC (English, Dec 15, 2026; guide built from the Dec 11, 2026 version, same rupee amounts) | https://www.icici.bank.in/managed-assets/docs/personal/cards/mitc_cc.pdf (redirects to `.../revamp-page-images/docs/pdf/mitc_cc.pdf`) |
 | MITC (Hindi) | https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc/mitc_cc_hindi.pdf |
 | Credit card T&Cs (English) | https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/terms-and-conditions/cc-tnc-english.pdf |
 | Credit cards landing page | https://www.icici.bank.in/personal-banking/cards/credit-card |
@@ -23,9 +23,16 @@
 | NRI credit cards page (read 15 Dec 2026) | https://www.icici.bank.in/nri-banking/cards/credit-card |
 | RuPay credit cards page (read 15 Dec 2026) | https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card |
 
+### Source document history
+
+| Version | Dated | Pages | What changed | Status |
+|---|---|---|---|---|
+| MITC | 15 Dec 2026 | 54 | No rupee amount changed. Section "9. Insurance Coverage and Claim Process" and its link to the Comprehensive Insurance Cover T&C PDF were deleted and replaced by one general-terms line: free cover on certain cards through ICICI Lombard, see the welcome-kit brochure or icici.bank.in | ✅ Compared with the 11 Dec 2026 version on 19 Dec 2026 |
+| MITC | 11 Dec 2026 | 55 | Baseline for this guide | ✅ Read 14 Dec 2026 |
+
 ### How to read this guide
 
-- **[MITC]** means the figure comes from the Dec 11, 2026 MITC. This wins over everything else.
+- **[MITC]** means the figure comes from the Dec 15, 2026 MITC; every rupee amount in it is identical to the Dec 11, 2026 version this guide was built from. This wins over everything else.
 - **[Page]** means it comes from the card's product page on icici.bank.in. Use it for benefits that the MITC does not cover (welcome gifts, lounges, golf, movies).
 - **⚠️ Unconfirmed** means no official ICICI source stated it, or two official sources disagree. Check with ICICI customer care before relying on it.
 - All rupee amounts are **exclusive of 18% GST** unless stated.
@@ -181,6 +188,23 @@ Only RuPay credit cards can be linked to UPI. Merchant (P2M) payments only; no p
 
 ---
 
+### 2.12 Change history (common terms)
+
+Dated changes to charges and rules that apply to ICICI cards generally. Card-specific changes are in each card's own **Change history** table. Newest first; the superseded condition stays in the Before column.
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 15 Dec 2026 | Insurance | The MITC no longer sets out insurance coverage or the claim process; one general-terms line says free cover is offered on certain cards through ICICI Lombard | Section 9 "Insurance Coverage and Claim Process" in the 55-page MITC of 11 Dec 2026, with a link to the Comprehensive Insurance Cover T&C PDF | MITC 15 Dec 2026 | ⚠️ The per-card insurance figures quoted in this guide come from product pages and are not affected; the MITC has simply stopped documenting them |
+| 11 Dec 2026 | Card replacement | ₹300 (₹3,500 Emeralde Private Metal and Times Black; ₹5,000 1838 Reserve) | ₹200 | MITC | ✅ |
+| 11 Dec 2026 | Other charges | Priority Pass replacement ₹300 on cards that carry Priority Pass | Nil | MITC | ✅ |
+| 1 Apr 2026 | Offers | BookMyShow offers need ₹25,000 spend in the previous quarter, met separately by each add-on card | No spend condition | Page | ⚠️ Before taken from the change's own wording |
+| 1 Feb 2026 | Rewards | Transportation spend capped per cycle (per-card caps in §2.8) | No transport cap | MITC | ⚠️ Before taken from the change's own wording |
+| 15 Jan 2026 | Other charges | ₹150 per cash payment at a branch | ₹100 | MITC | ✅ |
+| 15 Jan 2026 | Forex | DCC 3.5% on most cards (2% Emeralde family, 1.99% Amazon Pay, 1.49% Times Black, 0% MakeMyTrip and 1838 Reserve) | Earlier DCC rates per card not recorded | MITC | ⚠️ Before not recorded in this guide |
+| 1 Jan 2025 | Offers | Cashback offers on Amex variants, including BookMyShow, withdrawn | Cashback offers available | Page | ✅ |
+| 15 Nov 2024 | Interest | 3.75% per month (45% p.a.) on retail, cash, balance transfer, unpaid minimum due and late payment | Earlier rate not recorded | MITC | ⚠️ Before not recorded in this guide |
+| 15 Nov 2024 | Late payment | Current slab table | Earlier slabs not recorded | MITC | ⚠️ Before not recorded in this guide |
+
 ## 3. Card-by-card details
 
 ### 3.1 Premium / super-premium
@@ -228,6 +252,12 @@ Only RuPay credit cards can be linked to UPI. Merchant (P2M) payments only; no p
 - **Forex:** **2%** [MITC]. Cash advance fee Nil; late fee Nil; fuel waiver 1% at all pumps, up to ₹1 lakh per cycle [MITC]. Redemption fee Nil [MITC].
 - **Network:** Mastercard [Page].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 15 Jan 2026 | Fees | Add-on card ₹3,500 one-time | Not recorded | MITC | ⚠️ Before not recorded in this guide |
+
 #### ICICI Bank Emeralde Credit Card / Emeralde Private Credit Card
 - **Fees:** ₹12,000 joining; ₹12,000 from year 2. Reversed on **₹10,00,000** spend in the anniversary year. Add-on Nil [MITC].
 - **Rewards:** **4 RP per ₹100** on domestic and international spend; 1 RP per ₹100 on utility and insurance [Page].
@@ -239,6 +269,12 @@ Only RuPay credit cards can be linked to UPI. Merchant (P2M) payments only; no p
 - **Forex:** **2%** [MITC]. Cash advance fee Nil [MITC]. Fuel 1% at all pumps up to ₹4,000 [Page].
 - **Eligibility:** ₹1,50,000/month income [Page].
 - ⚠️ The product page covers only "Emeralde". The MITC treats Emeralde Private identically for fees, forex and caps.
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 24 Jul 2025 | Fees | Monthly membership plan closed to new issuance; existing holders get the month's charge reversed after ₹1,00,000 spend in the previous month | Monthly membership plan open to new applicants | MITC | ✅ |
 
 ### 3.2 Mid-tier "gemstone" cards
 
@@ -277,6 +313,12 @@ Only RuPay credit cards can be linked to UPI. Merchant (P2M) payments only; no p
 - **Fuel:** 1% waiver at HPCL on ₹400 to ₹4,000 [Page]. **Forex:** 3.5% [MITC].
 - **RuPay variant:** UPI-linkable, ₹2 lakh personal accident cover [Page].
 - Coral (Braille) for visually impaired customers from 25 Sep 2026 [MITC].
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 25 Sep 2026 | Other benefits | Coral (Braille) variant added for visually impaired customers | No Braille variant | MITC | ✅ |
 
 #### ICICI Bank Platinum Chip Credit Card
 - **Fees:** Nil joining and annual. Add-on ₹199 [MITC]. Older cards may carry ₹99 [MITC].
@@ -323,6 +365,12 @@ Only RuPay credit cards can be linked to UPI. Merchant (P2M) payments only; no p
   - ⚠️ The Coral RuPay page still says 0.99%; the MITC wins.
 - **Network:** Mastercard and RuPay [Page].
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 10 Nov 2026 | Forex | Forex and DCC 0% | Not recorded (the Coral RuPay page still says 0.99%) | MITC | ⚠️ Before not recorded in this guide |
+
 #### Adani One ICICI Bank Signature Credit Card
 - **Fees:** ₹5,000 joining; ₹5,000 from year 2. Fee reversed on **₹6,00,000** spend. Add-on ₹199 [MITC].
 - **Rewards (Adani OneApp Rewards, per ₹100):** **7 on the Adani One ecosystem, 2 international, 1.5 domestic** [Page].
@@ -349,6 +397,12 @@ Only RuPay credit cards can be linked to UPI. Merchant (P2M) payments only; no p
 - **Lounge:** **Unlimited** domestic and international (Priority Pass) [MITC, Page].
 - **Forex:** 3.5% [MITC]. ⚠️ Network not stated.
 
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 15 Jan 2026 | Rewards | 2 Skywards Miles per ₹100 | 2.5 Skywards Miles per ₹100 | MITC | ✅ |
+
 #### Emirates Skywards ICICI Bank Sapphiro Credit Card
 - **Fees:** ₹5,000 joining; ₹5,000 from year 2. No spend waiver listed. Add-on ₹199 [MITC].
 - **Miles:** **1.5 per ₹100** from 15 Jan 2026 (was 2); none on insurance, utility, government or education [MITC].
@@ -356,6 +410,12 @@ Only RuPay credit cards can be linked to UPI. Merchant (P2M) payments only; no p
 - **Welcome:** 5,000 miles and Skywards Silver; keeping Silver needs ₹5 lakh annual spend [Page].
 - **Lounge:** 2 international per year (Priority Pass); domestic 2 per quarter with ₹75k spend [Page].
 - **Forex:** 3.5% [MITC].
+
+**Change history**
+
+| Effective | Category | Now | Before | Source | Note |
+|---|---|---|---|---|---|
+| 15 Jan 2026 | Rewards | 1.5 Skywards Miles per ₹100 | 2 Skywards Miles per ₹100 | MITC | ✅ |
 
 #### Emirates Skywards ICICI Bank Rubyx Credit Card (closed to new applicants)
 - **Fees:** ₹1,000 joining; ₹1,000 from year 2; cannot be waived [MITC, Page].
@@ -411,7 +471,7 @@ Only RuPay credit cards can be linked to UPI. Merchant (P2M) payments only; no p
 
 ---
 
-## 4. Fee and waiver summary (MITC, Dec 11, 2026)
+## 4. Fee and waiver summary (MITC, Dec 15, 2026)
 
 All amounts in ₹, excluding GST. "Waiver spend" is the minimum spend in the card's anniversary year to reverse the annual fee. Add-on fees apply from 15 Nov 2024.
 
